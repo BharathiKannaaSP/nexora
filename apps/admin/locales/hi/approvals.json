@@ -127,7 +127,8 @@
       "documents": "दस्तावेज़",
       "noDocuments": "इस अनुरोध के साथ कोई दस्तावेज़ संलग्न नहीं किया गया।",
       "creatorAccessTitle": "संगठन का पूर्ण एक्सेस",
-      "creatorAccess": "निर्माता संगठन का एडमिन बन जाता है और उसे इसकी हर अनुमति मिलती है।"
+      "creatorAccess": "निर्माता संगठन का एडमिन बन जाता है और उसे इसकी हर अनुमति मिलती है।",
+      "ai": "AI समीक्षा"
     },
     "accessSummary": {
       "title": "अनुरोधित एक्सेस का सारांश",
@@ -190,6 +191,89 @@
       "reasonRequired": "अस्वीकृति का कारण बताएँ।",
       "confirmApprove": "स्वीकृत करें",
       "confirmReject": "अस्वीकार करें"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "AI समीक्षा",
+      "starting": "शुरू हो रही है…",
+      "running": "AI समीक्षा चल रही है…",
+      "completed": "AI समीक्षा पूरी हुई",
+      "retry": "AI समीक्षा दोबारा चलाएँ"
+    },
+    "toast": {
+      "completed": "AI समीक्षा पूरी हुई",
+      "failed": "AI समीक्षा पूरी नहीं हो सकी"
+    },
+    "empty": {
+      "title": "अभी तक कोई AI समीक्षा नहीं",
+      "description": "अनुरोध के समीक्षक पता, दस्तावेज़ और विवरण जाँचने के लिए एक AI समीक्षा चला सकते हैं।"
+    },
+    "running": {
+      "title": "AI समीक्षा जारी है",
+      "description": "यह बैकग्राउंड में चलती है और आमतौर पर एक-दो मिनट लेती है। आप यह पेज छोड़कर बाद में लौट सकते हैं।"
+    },
+    "failed": {
+      "title": "AI समीक्षा पूरी नहीं हो सकी",
+      "description": "इस अनुरोध की मैन्युअल समीक्षा करें, या AI समीक्षा दोबारा चलाएँ।"
+    },
+    "counts": "{pass} सफल · {warn} जाँचें · {fail} विफल",
+    "completedAt": "पूरी हुई {date}",
+    "disclaimer": "आपके निर्णय में मदद के लिए स्वचालित जाँच। अंतिम निर्णय आपका है।",
+    "recommendation": {
+      "APPROVE": "स्वीकृति के लिए ठीक लगता है",
+      "MANUAL_REVIEW": "ध्यान से देखने की ज़रूरत",
+      "REJECT": "अस्वीकार करने की सलाह"
+    },
+    "verdict": {
+      "PASS": "सफल",
+      "WARN": "जाँचें",
+      "FAIL": "विफल",
+      "NOT_APPLICABLE": "लागू नहीं"
+    },
+    "sections": {
+      "summary": "सारांश",
+      "concerns": "चिंताएँ",
+      "strengths": "मज़बूत पक्ष",
+      "questions": "आवेदक से पूछें",
+      "address": "पता",
+      "documents": "दस्तावेज़",
+      "otherChecks": "अन्य जाँच"
+    },
+    "address": {
+      "none": "कोई पता नहीं दिया गया",
+      "postalCodeExists": "पिन कोड मौजूद है",
+      "postalCodeMatchesCity": "पिन कोड शहर से मेल खाता है",
+      "postalCodeMatchesState": "पिन कोड राज्य से मेल खाता है",
+      "cityStateCountryConsistent": "शहर, राज्य और देश मेल खाते हैं",
+      "streetAddressComplete": "सड़क का पता पूरा है",
+      "matchesAddressProof": "पते के प्रमाण से मेल खाता है"
+    },
+    "document": {
+      "uploadedAs": "{slot} के रूप में अपलोड किया गया",
+      "detectedAs": "ऐसा लगता है: {type}",
+      "rightDocumentType": "इस स्थान के लिए सही दस्तावेज़",
+      "legible": "पढ़ने योग्य",
+      "notExpired": "मान्य, समाप्त नहीं",
+      "noSignsOfTampering": "छेड़छाड़ के कोई संकेत नहीं",
+      "detailsMatchApplication": "विवरण आवेदन से मेल खाते हैं",
+      "extracted": "दस्तावेज़ में मिले विवरण",
+      "field": "फ़ील्ड",
+      "value": "मान",
+      "match": "आवेदन से मेल"
+    },
+    "match": {
+      "YES": "मेल खाता है",
+      "NO": "मेल नहीं खाता",
+      "NOT_IN_FORM": "फ़ॉर्म में नहीं"
+    },
+    "category": {
+      "IDENTITY": "पहचान",
+      "BUSINESS": "व्यवसाय",
+      "EMPLOYMENT": "रोज़गार",
+      "CONTACT": "संपर्क",
+      "CONSISTENCY": "संगति",
+      "PERMISSIONS": "अनुमतियाँ"
     }
   }
 }

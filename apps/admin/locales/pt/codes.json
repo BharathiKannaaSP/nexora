@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "Esta solicitação já foi decidida",
   "APPROVAL_FORBIDDEN": "Você não pode mais revisar esta solicitação",
   "APPROVAL_COUNTRY_FORBIDDEN": "Você não tem acesso a esta solicitação neste país",
-  "APPROVAL_REQUEST_INCOMPLETE": "Faltam nesta solicitação informações necessárias para aprová-la"
+  "APPROVAL_REQUEST_INCOMPLETE": "Faltam nesta solicitação informações necessárias para aprová-la",
+  "AI_REVIEW": {
+    "QUEUED": "Revisão com IA iniciada"
+  },
+  "AI_REVIEW_EXISTS": "Esta solicitação já tem uma revisão com IA",
+  "AI_REVIEW_FORBIDDEN": "Só o revisor da solicitação pode iniciar uma revisão com IA",
+  "AI_REVIEW_UNAVAILABLE": "Não é possível iniciar a revisão com IA agora. Tente mais tarde."
 }

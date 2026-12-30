@@ -14,6 +14,8 @@ export const APPROVAL_DETAIL_TABS = {
   details: ["personal", "request"],
   access: ["permissions"],
   documents: ["documents"],
+  // Not a submitted part: the AI review (AiReviewPanel).
+  ai: [],
 } as const satisfies Record<string, readonly SubmittedPart[]>
 
 export type ApprovalDetailTab = keyof typeof APPROVAL_DETAIL_TABS

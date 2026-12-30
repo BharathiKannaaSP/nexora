@@ -21,6 +21,7 @@ import { useFormatDateTime } from "@/hooks/use-format-date-time"
 
 import { APPROVAL_STATUS_CONFIG } from "../approval-badges"
 import { APPROVAL_TYPES } from "../approval-types"
+import { AiReviewButton } from "./ai-review-button"
 
 interface ApprovalDetailHeaderProps {
   approval: ApprovalDetail
@@ -117,7 +118,10 @@ export const ApprovalDetailHeader = ({
             {t("detail.back", { list: t(`types.${approval.type}.tab`) })}
           </Link>
         </div>
-        <ActionCard approval={approval} />
+        <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
+          <AiReviewButton approval={approval} />
+          <ActionCard approval={approval} />
+        </div>
       </div>
 
       <div className="flex items-center gap-4 rounded-xl border bg-card p-4 sm:p-5">

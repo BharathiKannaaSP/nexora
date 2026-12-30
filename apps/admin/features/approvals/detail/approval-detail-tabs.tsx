@@ -11,6 +11,7 @@ import { PageSection } from "@/components/common/page/page-section"
 import SubmittedInformation from "@/features/onboarding/review/submitted-information"
 import { withSearchParams } from "@/lib/url/search-params"
 
+import { AiReviewPanel } from "./ai-review-panel"
 import {
   APPROVAL_DETAIL_TABS,
   APPROVAL_TAB_PARAM,
@@ -60,6 +61,9 @@ export const ApprovalDetailTabs = ({
       />
     ) : null
 
+  const content =
+    tab === "ai" ? <AiReviewPanel review={approval.aiReview} /> : empty
+
   return (
     <PageSection aria-label={t("detail.tabs.label")}>
       <FilterTabs
@@ -72,7 +76,7 @@ export const ApprovalDetailTabs = ({
           count: value === "documents" ? documentCount : undefined,
         }))}
       />
-      {empty ?? (
+      {content ?? (
         <SubmittedInformation
           bare
           parts={APPROVAL_DETAIL_TABS[tab]}

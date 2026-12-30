@@ -127,7 +127,8 @@
       "documents": "書類",
       "noDocuments": "この申請には書類が添付されていません。",
       "creatorAccessTitle": "組織への完全なアクセス",
-      "creatorAccess": "作成者は組織の管理者となり、組織内のすべての権限を持ちます。"
+      "creatorAccess": "作成者は組織の管理者となり、組織内のすべての権限を持ちます。",
+      "ai": "AIレビュー"
     },
     "accessSummary": {
       "title": "申請されたアクセスの概要",
@@ -190,6 +191,89 @@
       "reasonRequired": "却下の理由を入力してください。",
       "confirmApprove": "承認",
       "confirmReject": "却下"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "AIレビュー",
+      "starting": "開始しています…",
+      "running": "AIレビュー実行中…",
+      "completed": "AIレビュー完了",
+      "retry": "AIレビューを再試行"
+    },
+    "toast": {
+      "completed": "AIレビューが完了しました",
+      "failed": "AIレビューを完了できませんでした"
+    },
+    "empty": {
+      "title": "AIレビューはまだありません",
+      "description": "申請の担当レビュアーは、住所・書類・詳細を確認するAIレビューを1回実行できます。"
+    },
+    "running": {
+      "title": "AIレビュー実行中",
+      "description": "バックグラウンドで実行され、通常1〜2分かかります。このページを離れて後で戻れます。"
+    },
+    "failed": {
+      "title": "AIレビューを完了できませんでした",
+      "description": "この申請を手動で確認するか、AIレビューを再試行してください。"
+    },
+    "counts": "合格 {pass} · 要確認 {warn} · 不合格 {fail}",
+    "completedAt": "{date} に完了",
+    "disclaimer": "判断を支援する自動チェックです。最終判断はあなたが行います。",
+    "recommendation": {
+      "APPROVE": "承認して問題なさそうです",
+      "MANUAL_REVIEW": "詳しい確認が必要です",
+      "REJECT": "却下を推奨します"
+    },
+    "verdict": {
+      "PASS": "合格",
+      "WARN": "要確認",
+      "FAIL": "不合格",
+      "NOT_APPLICABLE": "対象外"
+    },
+    "sections": {
+      "summary": "概要",
+      "concerns": "懸念点",
+      "strengths": "良い点",
+      "questions": "申請者に確認すること",
+      "address": "住所",
+      "documents": "書類",
+      "otherChecks": "その他のチェック"
+    },
+    "address": {
+      "none": "住所の記載なし",
+      "postalCodeExists": "郵便番号が存在する",
+      "postalCodeMatchesCity": "郵便番号が市区町村と一致",
+      "postalCodeMatchesState": "郵便番号が都道府県・州と一致",
+      "cityStateCountryConsistent": "市区町村・州・国が整合",
+      "streetAddressComplete": "番地まで記載されている",
+      "matchesAddressProof": "住所証明と一致"
+    },
+    "document": {
+      "uploadedAs": "{slot} としてアップロード",
+      "detectedAs": "判定: {type}",
+      "rightDocumentType": "この欄に適した書類",
+      "legible": "判読可能",
+      "notExpired": "有効期限内",
+      "noSignsOfTampering": "改ざんの兆候なし",
+      "detailsMatchApplication": "記載内容が申請と一致",
+      "extracted": "書類に記載された内容",
+      "field": "項目",
+      "value": "値",
+      "match": "申請との一致"
+    },
+    "match": {
+      "YES": "一致",
+      "NO": "不一致",
+      "NOT_IN_FORM": "フォームにない"
+    },
+    "category": {
+      "IDENTITY": "本人確認",
+      "BUSINESS": "事業",
+      "EMPLOYMENT": "雇用",
+      "CONTACT": "連絡先",
+      "CONSISTENCY": "整合性",
+      "PERMISSIONS": "権限"
     }
   }
 }

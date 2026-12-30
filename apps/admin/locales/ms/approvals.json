@@ -127,7 +127,8 @@
       "documents": "Dokumen",
       "noDocuments": "Tiada dokumen dilampirkan pada permintaan ini.",
       "creatorAccessTitle": "Akses penuh organisasi",
-      "creatorAccess": "Pencipta menjadi pentadbir organisasi, dengan setiap kebenaran di dalamnya."
+      "creatorAccess": "Pencipta menjadi pentadbir organisasi, dengan setiap kebenaran di dalamnya.",
+      "ai": "Semakan AI"
     },
     "accessSummary": {
       "title": "Ringkasan akses yang diminta",
@@ -190,6 +191,89 @@
       "reasonRequired": "Berikan sebab penolakan.",
       "confirmApprove": "Luluskan",
       "confirmReject": "Tolak"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Semakan AI",
+      "starting": "Memulakan…",
+      "running": "Semakan AI sedang berjalan…",
+      "completed": "Semakan AI selesai",
+      "retry": "Cuba semula semakan AI"
+    },
+    "toast": {
+      "completed": "Semakan AI selesai",
+      "failed": "Semakan AI tidak dapat diselesaikan"
+    },
+    "empty": {
+      "title": "Belum ada semakan AI",
+      "description": "Penyemak permohonan boleh menjalankan satu semakan AI untuk mengesahkan alamat, dokumen dan butirannya."
+    },
+    "running": {
+      "title": "Semakan AI sedang dijalankan",
+      "description": "Ia berjalan di latar belakang dan biasanya mengambil masa seminit dua. Anda boleh meninggalkan halaman ini dan kembali."
+    },
+    "failed": {
+      "title": "Semakan AI tidak dapat diselesaikan",
+      "description": "Semak permohonan ini secara manual, atau cuba semula semakan AI."
+    },
+    "counts": "{pass} lulus · {warn} perlu disemak · {fail} gagal",
+    "completedAt": "selesai {date}",
+    "disclaimer": "Semakan automatik untuk menyokong keputusan anda. Keputusan muktamad di tangan anda.",
+    "recommendation": {
+      "APPROVE": "Nampak sesuai untuk diluluskan",
+      "MANUAL_REVIEW": "Perlu diteliti",
+      "REJECT": "Disyorkan untuk ditolak"
+    },
+    "verdict": {
+      "PASS": "Lulus",
+      "WARN": "Semak",
+      "FAIL": "Gagal",
+      "NOT_APPLICABLE": "T/B"
+    },
+    "sections": {
+      "summary": "Ringkasan",
+      "concerns": "Kebimbangan",
+      "strengths": "Kekuatan",
+      "questions": "Tanya pemohon",
+      "address": "Alamat",
+      "documents": "Dokumen",
+      "otherChecks": "Semakan lain"
+    },
+    "address": {
+      "none": "Tiada alamat diberikan",
+      "postalCodeExists": "Poskod wujud",
+      "postalCodeMatchesCity": "Poskod sepadan dengan bandar",
+      "postalCodeMatchesState": "Poskod sepadan dengan negeri",
+      "cityStateCountryConsistent": "Bandar, negeri dan negara sepadan",
+      "streetAddressComplete": "Alamat jalan lengkap",
+      "matchesAddressProof": "Sepadan dengan bukti alamat"
+    },
+    "document": {
+      "uploadedAs": "Dimuat naik sebagai {slot}",
+      "detectedAs": "Kelihatan seperti: {type}",
+      "rightDocumentType": "Dokumen yang betul untuk ruangan ini",
+      "legible": "Boleh dibaca",
+      "notExpired": "Sah, belum tamat tempoh",
+      "noSignsOfTampering": "Tiada tanda dipalsukan",
+      "detailsMatchApplication": "Butiran sepadan dengan permohonan",
+      "extracted": "Butiran yang ditemui dalam dokumen",
+      "field": "Medan",
+      "value": "Nilai",
+      "match": "Sepadan dengan permohonan"
+    },
+    "match": {
+      "YES": "Sepadan",
+      "NO": "Tidak sepadan",
+      "NOT_IN_FORM": "Tiada dalam borang"
+    },
+    "category": {
+      "IDENTITY": "Identiti",
+      "BUSINESS": "Perniagaan",
+      "EMPLOYMENT": "Pekerjaan",
+      "CONTACT": "Hubungan",
+      "CONSISTENCY": "Konsistensi",
+      "PERMISSIONS": "Kebenaran"
     }
   }
 }

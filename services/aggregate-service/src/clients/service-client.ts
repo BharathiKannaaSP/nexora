@@ -3,7 +3,8 @@ import type { ApiErrorResponse } from "@nexora/shared/types/api"
 
 import { env } from "../config/aggregate-env"
 
-type ServiceName = "auth" | "onboarding" | "user" | "organization" | "media"
+type ServiceName =
+  "auth" | "onboarding" | "user" | "organization" | "media" | "ai"
 
 const baseUrls: Record<ServiceName, string> = {
   auth: env.AUTH_SERVICE_URL,
@@ -11,6 +12,7 @@ const baseUrls: Record<ServiceName, string> = {
   user: env.USER_SERVICE_URL,
   organization: env.ORGANIZATION_SERVICE_URL,
   media: env.MEDIA_SERVICE_URL,
+  ai: env.AI_SERVICE_URL,
 }
 
 type QueryValue = string | number | boolean | null | undefined

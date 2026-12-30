@@ -6,6 +6,7 @@ import type {
   ApprovalStatus,
 } from "@nexora/schemas/onboarding/approvals"
 
+import type { AiReview } from "./ai-review"
 import type { AdminAccessRequest, OrganizationRequest } from "./onboarding"
 import type { OrganizationDirectoryEntry } from "./organization"
 import type { UserDetailsResponseData } from "./user"
@@ -83,7 +84,10 @@ export interface ListApprovalsResponseData {
 /** The request itself, as the applicant submitted it. */
 export type ApprovalRequestRecord =
   | { type: "ADMIN_ACCESS"; adminAccessRequest: AdminAccessRequest }
-  | { type: "CREATE_ORG" | "JOIN_ORG"; organizationRequest: OrganizationRequest }
+  | {
+      type: "CREATE_ORG" | "JOIN_ORG"
+      organizationRequest: OrganizationRequest
+    }
 
 /** One request as onboarding-service knows it, for its reviewer. */
 export interface ApprovalRecordItem extends ApprovalQueueItem {
@@ -120,6 +124,10 @@ export interface ApprovalDetail extends ApprovalListItem {
   organization: OrganizationDirectoryEntry | null
   /** By object key, for the logo and documents; a key that failed is missing. */
   fileUrls: Record<string, ApprovalFileUrls>
+  /** The AI review; null until someone starts one, or if ai-service is down. */
+  aiReview: AiReview | null
+  /** The caller may start the AI review: its current reviewer, while open. */
+  canStartAiReview: boolean
 }
 
 /** GET /aggregate/approvals/:type/:id */

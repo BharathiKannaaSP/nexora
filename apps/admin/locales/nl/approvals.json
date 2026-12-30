@@ -127,7 +127,8 @@
       "documents": "Documenten",
       "noDocuments": "Er zijn geen documenten bij deze aanvraag gevoegd.",
       "creatorAccessTitle": "Volledige toegang tot de organisatie",
-      "creatorAccess": "De maker wordt beheerder van de organisatie, met alle rechten daarin."
+      "creatorAccess": "De maker wordt beheerder van de organisatie, met alle rechten daarin.",
+      "ai": "AI-beoordeling"
     },
     "accessSummary": {
       "title": "Overzicht van aangevraagde toegang",
@@ -190,6 +191,89 @@
       "reasonRequired": "Geef een reden voor de afwijzing op.",
       "confirmApprove": "Goedkeuren",
       "confirmReject": "Afwijzen"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "AI-beoordeling",
+      "starting": "Starten…",
+      "running": "AI-beoordeling loopt…",
+      "completed": "AI-beoordeling voltooid",
+      "retry": "AI-beoordeling opnieuw proberen"
+    },
+    "toast": {
+      "completed": "AI-beoordeling voltooid",
+      "failed": "AI-beoordeling kon niet worden voltooid"
+    },
+    "empty": {
+      "title": "Nog geen AI-beoordeling",
+      "description": "De beoordelaar van de aanvraag kan één AI-beoordeling uitvoeren om adres, documenten en gegevens te controleren."
+    },
+    "running": {
+      "title": "AI-beoordeling bezig",
+      "description": "Deze loopt op de achtergrond en duurt meestal een à twee minuten. Je kunt deze pagina verlaten en later terugkomen."
+    },
+    "failed": {
+      "title": "AI-beoordeling kon niet worden voltooid",
+      "description": "Beoordeel deze aanvraag handmatig, of probeer de AI-beoordeling opnieuw."
+    },
+    "counts": "{pass} geslaagd · {warn} te controleren · {fail} mislukt",
+    "completedAt": "voltooid {date}",
+    "disclaimer": "Automatische controles ter ondersteuning van je besluit. Jij neemt de beslissing.",
+    "recommendation": {
+      "APPROVE": "Lijkt goed om goed te keuren",
+      "MANUAL_REVIEW": "Moet nader bekeken worden",
+      "REJECT": "Afwijzen aanbevolen"
+    },
+    "verdict": {
+      "PASS": "Geslaagd",
+      "WARN": "Controleren",
+      "FAIL": "Mislukt",
+      "NOT_APPLICABLE": "N.v.t."
+    },
+    "sections": {
+      "summary": "Samenvatting",
+      "concerns": "Aandachtspunten",
+      "strengths": "Sterke punten",
+      "questions": "Vraag de aanvrager",
+      "address": "Adres",
+      "documents": "Documenten",
+      "otherChecks": "Overige controles"
+    },
+    "address": {
+      "none": "Geen adres opgegeven",
+      "postalCodeExists": "Postcode bestaat",
+      "postalCodeMatchesCity": "Postcode hoort bij de plaats",
+      "postalCodeMatchesState": "Postcode hoort bij de provincie",
+      "cityStateCountryConsistent": "Plaats, provincie en land kloppen",
+      "streetAddressComplete": "Straatadres is volledig",
+      "matchesAddressProof": "Komt overeen met het adresbewijs"
+    },
+    "document": {
+      "uploadedAs": "Geüpload als {slot}",
+      "detectedAs": "Lijkt op: {type}",
+      "rightDocumentType": "Juist document voor dit vak",
+      "legible": "Leesbaar",
+      "notExpired": "Geldig, niet verlopen",
+      "noSignsOfTampering": "Geen tekenen van vervalsing",
+      "detailsMatchApplication": "Gegevens komen overeen met de aanvraag",
+      "extracted": "Gegevens in het document",
+      "field": "Veld",
+      "value": "Waarde",
+      "match": "Komt overeen met de aanvraag"
+    },
+    "match": {
+      "YES": "Komt overeen",
+      "NO": "Komt niet overeen",
+      "NOT_IN_FORM": "Niet in formulier"
+    },
+    "category": {
+      "IDENTITY": "Identiteit",
+      "BUSINESS": "Bedrijf",
+      "EMPLOYMENT": "Dienstverband",
+      "CONTACT": "Contact",
+      "CONSISTENCY": "Samenhang",
+      "PERMISSIONS": "Rechten"
     }
   }
 }

@@ -1,6 +1,7 @@
-import type {
-  ApprovalDetailQuery,
-  ApprovalRequestParams,
+import {
+  isOpenApprovalStatus,
+  type ApprovalDetailQuery,
+  type ApprovalRequestParams,
 } from "@nexora/schemas/onboarding/approvals"
 import { AppError } from "@nexora/shared/express/app-error"
 import type {
@@ -11,6 +12,7 @@ import type {
 import type { OrganizationDirectoryEntry } from "@nexora/shared/types/organization"
 import type { UserDetailsResponseData } from "@nexora/shared/types/user"
 
+import { fetchAiReview } from "../../clients/ai-review"
 import {
   signFileUrls,
   signFileViewAndDownloadUrls,
@@ -114,10 +116,11 @@ export const getApprovalDetail = async (
     ...(item.reviewedByUserId ? [item.reviewedByUserId] : []),
   ]
 
-  const [users, applicant, fileUrls] = await Promise.all([
+  const [users, applicant, fileUrls, aiReview] = await Promise.all([
     lookupUsers(userId, [...new Set(people)]),
     fetchApplicant(userId, item.submittedByUserId),
     signFileViewAndDownloadUrls(userId, requestFiles(request)),
+    fetchAiReview(userId, { type, id }),
   ])
   const avatarUrls = await signFileUrls(
     userId,
@@ -146,6 +149,10 @@ export const getApprovalDetail = async (
       request,
       organization,
       fileUrls: Object.fromEntries(fileUrls),
+      aiReview,
+      // Past deciders can open the page too, but only its reviewer starts one.
+      canStartAiReview:
+        isOpenApprovalStatus(item.status) && item.assignedToUserId === userId,
     },
   }
 }

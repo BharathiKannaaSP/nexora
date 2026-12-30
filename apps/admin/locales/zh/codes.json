@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "此申请已处理",
   "APPROVAL_FORBIDDEN": "您已无法审核此申请",
   "APPROVAL_COUNTRY_FORBIDDEN": "您无权在此国家/地区访问此申请",
-  "APPROVAL_REQUEST_INCOMPLETE": "此申请缺少批准所需的信息"
+  "APPROVAL_REQUEST_INCOMPLETE": "此申请缺少批准所需的信息",
+  "AI_REVIEW": {
+    "QUEUED": "AI 审核已启动"
+  },
+  "AI_REVIEW_EXISTS": "此申请已有 AI 审核",
+  "AI_REVIEW_FORBIDDEN": "只有该申请的审核人可以启动 AI 审核",
+  "AI_REVIEW_UNAVAILABLE": "现在无法启动 AI 审核，请稍后重试。"
 }

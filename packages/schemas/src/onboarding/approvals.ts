@@ -1,4 +1,5 @@
 import z from "zod"
+
 import { PermissionAction, PermissionModuleCode } from "./become-admin"
 
 export const APPROVAL_REQUEST_TYPES = [
@@ -53,7 +54,6 @@ export const REVIEWER_MODULE = {
 
 /** Approving or rejecting changes a request: VIEW isn't enough. */
 export const REVIEWER_ACCESS_LEVEL = "EDIT" as const satisfies PermissionAction
-
 
 // ALL by default, so a request that moved on (e.g. to UNDER_REVIEW or
 // APPROVED) stays in sight instead of vanishing behind the filter.
@@ -145,6 +145,18 @@ export const approvalDetailQuerySchema = z.object({
   country: countryCodeSchema,
 })
 export type ApprovalDetailQuery = z.infer<typeof approvalDetailQuerySchema>
+
+/**
+ * POST /aggregate/approvals/:type/:id/ai-review. `lang` is the page's
+ * /[lang]: the AI writes its review in it.
+ */
+export const aiReviewQuerySchema = approvalDetailQuerySchema.extend({
+  lang: z
+    .string()
+    .regex(/^[a-z]{2}$/)
+    .catch("en"),
+})
+export type AiReviewQuery = z.infer<typeof aiReviewQuerySchema>
 
 export const APPROVAL_DECISIONS = ["APPROVE", "REJECT"] as const
 export type ApprovalDecision = (typeof APPROVAL_DECISIONS)[number]

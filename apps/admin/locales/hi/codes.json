@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "इस अनुरोध पर पहले ही निर्णय लिया जा चुका है",
   "APPROVAL_FORBIDDEN": "आप अब इस अनुरोध की समीक्षा नहीं कर सकते",
   "APPROVAL_COUNTRY_FORBIDDEN": "इस देश में आपके पास इस अनुरोध की पहुँच नहीं है",
-  "APPROVAL_REQUEST_INCOMPLETE": "इस अनुरोध में स्वीकृति के लिए आवश्यक विवरण नहीं हैं"
+  "APPROVAL_REQUEST_INCOMPLETE": "इस अनुरोध में स्वीकृति के लिए आवश्यक विवरण नहीं हैं",
+  "AI_REVIEW": {
+    "QUEUED": "AI समीक्षा शुरू हुई"
+  },
+  "AI_REVIEW_EXISTS": "इस अनुरोध की AI समीक्षा पहले से मौजूद है",
+  "AI_REVIEW_FORBIDDEN": "केवल अनुरोध के समीक्षक AI समीक्षा शुरू कर सकते हैं",
+  "AI_REVIEW_UNAVAILABLE": "अभी AI समीक्षा शुरू नहीं हो सकती। बाद में फिर कोशिश करें।"
 }

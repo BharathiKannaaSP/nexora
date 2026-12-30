@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "Über diese Anfrage wurde bereits entschieden",
   "APPROVAL_FORBIDDEN": "Sie können diese Anfrage nicht mehr prüfen",
   "APPROVAL_COUNTRY_FORBIDDEN": "Sie haben in diesem Land keinen Zugriff auf diese Anfrage",
-  "APPROVAL_REQUEST_INCOMPLETE": "Dieser Anfrage fehlen Angaben, die für die Genehmigung erforderlich sind"
+  "APPROVAL_REQUEST_INCOMPLETE": "Dieser Anfrage fehlen Angaben, die für die Genehmigung erforderlich sind",
+  "AI_REVIEW": {
+    "QUEUED": "KI-Prüfung gestartet"
+  },
+  "AI_REVIEW_EXISTS": "Für diesen Antrag gibt es bereits eine KI-Prüfung",
+  "AI_REVIEW_FORBIDDEN": "Nur die prüfende Person des Antrags kann eine KI-Prüfung starten",
+  "AI_REVIEW_UNAVAILABLE": "Die KI-Prüfung kann gerade nicht gestartet werden. Versuchen Sie es später erneut."
 }

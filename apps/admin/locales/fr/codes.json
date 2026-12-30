@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "Une décision a déjà été prise pour cette demande",
   "APPROVAL_FORBIDDEN": "Vous ne pouvez plus examiner cette demande",
   "APPROVAL_COUNTRY_FORBIDDEN": "Vous n'avez pas accès à cette demande dans ce pays",
-  "APPROVAL_REQUEST_INCOMPLETE": "Il manque à cette demande des informations nécessaires à son approbation"
+  "APPROVAL_REQUEST_INCOMPLETE": "Il manque à cette demande des informations nécessaires à son approbation",
+  "AI_REVIEW": {
+    "QUEUED": "Analyse IA lancée"
+  },
+  "AI_REVIEW_EXISTS": "Cette demande a déjà une analyse IA",
+  "AI_REVIEW_FORBIDDEN": "Seul le réviseur de la demande peut lancer une analyse IA",
+  "AI_REVIEW_UNAVAILABLE": "Impossible de lancer l'analyse IA pour le moment. Réessayez plus tard."
 }

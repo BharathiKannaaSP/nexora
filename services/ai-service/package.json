@@ -1,0 +1,11 @@
+{
+  "name": "@nexora/ai-service",
+  "version": "1.0.0",
+  "description": "Nexora AI review service (Python, FastAPI)",
+  "private": true,
+  "scripts": {
+    "dev": "sh scripts/run.sh uvicorn app.main:app --reload --port 4007",
+    "worker:dev": "sh scripts/run.sh python -m app.worker",
+    "test": "sh scripts/run.sh pytest"
+  }
+}

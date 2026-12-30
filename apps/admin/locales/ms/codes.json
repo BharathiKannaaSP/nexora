@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "Permintaan ini telah pun diputuskan",
   "APPROVAL_FORBIDDEN": "Anda tidak lagi boleh menyemak permintaan ini",
   "APPROVAL_COUNTRY_FORBIDDEN": "Anda tiada akses kepada permintaan ini di negara ini",
-  "APPROVAL_REQUEST_INCOMPLETE": "Permintaan ini kekurangan butiran yang diperlukan untuk meluluskannya"
+  "APPROVAL_REQUEST_INCOMPLETE": "Permintaan ini kekurangan butiran yang diperlukan untuk meluluskannya",
+  "AI_REVIEW": {
+    "QUEUED": "Semakan AI dimulakan"
+  },
+  "AI_REVIEW_EXISTS": "Permohonan ini sudah mempunyai semakan AI",
+  "AI_REVIEW_FORBIDDEN": "Hanya penyemak permohonan boleh memulakan semakan AI",
+  "AI_REVIEW_UNAVAILABLE": "Semakan AI tidak dapat dimulakan sekarang. Cuba lagi nanti."
 }

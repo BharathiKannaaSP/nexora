@@ -127,7 +127,8 @@
       "documents": "文件",
       "noDocuments": "此申请未附加任何文件。",
       "creatorAccessTitle": "组织完全访问权限",
-      "creatorAccess": "创建者将成为该组织的管理员，拥有组织内的所有权限。"
+      "creatorAccess": "创建者将成为该组织的管理员，拥有组织内的所有权限。",
+      "ai": "AI 审核"
     },
     "accessSummary": {
       "title": "申请权限摘要",
@@ -190,6 +191,89 @@
       "reasonRequired": "请填写拒绝理由。",
       "confirmApprove": "批准",
       "confirmReject": "拒绝"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "AI 审核",
+      "starting": "正在启动…",
+      "running": "AI 审核进行中…",
+      "completed": "AI 审核已完成",
+      "retry": "重试 AI 审核"
+    },
+    "toast": {
+      "completed": "AI 审核已完成",
+      "failed": "AI 审核未能完成"
+    },
+    "empty": {
+      "title": "暂无 AI 审核",
+      "description": "该申请的审核人可以运行一次 AI 审核，以核实其地址、文件和信息。"
+    },
+    "running": {
+      "title": "AI 审核进行中",
+      "description": "它在后台运行，通常需要一两分钟。你可以离开此页面，稍后再回来。"
+    },
+    "failed": {
+      "title": "AI 审核未能完成",
+      "description": "请人工审核此申请，或重试 AI 审核。"
+    },
+    "counts": "通过 {pass} · 待核实 {warn} · 未通过 {fail}",
+    "completedAt": "完成于 {date}",
+    "disclaimer": "用于辅助决策的自动检查。最终决定由你做出。",
+    "recommendation": {
+      "APPROVE": "看起来可以批准",
+      "MANUAL_REVIEW": "需要仔细查看",
+      "REJECT": "建议拒绝"
+    },
+    "verdict": {
+      "PASS": "通过",
+      "WARN": "待核实",
+      "FAIL": "未通过",
+      "NOT_APPLICABLE": "不适用"
+    },
+    "sections": {
+      "summary": "摘要",
+      "concerns": "问题",
+      "strengths": "优点",
+      "questions": "需向申请人询问",
+      "address": "地址",
+      "documents": "文件",
+      "otherChecks": "其他检查"
+    },
+    "address": {
+      "none": "未提供地址",
+      "postalCodeExists": "邮政编码存在",
+      "postalCodeMatchesCity": "邮政编码与城市一致",
+      "postalCodeMatchesState": "邮政编码与省/州一致",
+      "cityStateCountryConsistent": "城市、省/州和国家一致",
+      "streetAddressComplete": "街道地址完整",
+      "matchesAddressProof": "与地址证明一致"
+    },
+    "document": {
+      "uploadedAs": "上传为 {slot}",
+      "detectedAs": "识别为：{type}",
+      "rightDocumentType": "此栏位的正确文件",
+      "legible": "清晰可读",
+      "notExpired": "有效，未过期",
+      "noSignsOfTampering": "无篡改迹象",
+      "detailsMatchApplication": "信息与申请一致",
+      "extracted": "文件中识别到的信息",
+      "field": "字段",
+      "value": "值",
+      "match": "与申请一致"
+    },
+    "match": {
+      "YES": "一致",
+      "NO": "不一致",
+      "NOT_IN_FORM": "表单中没有"
+    },
+    "category": {
+      "IDENTITY": "身份",
+      "BUSINESS": "企业",
+      "EMPLOYMENT": "雇佣",
+      "CONTACT": "联系方式",
+      "CONSISTENCY": "一致性",
+      "PERMISSIONS": "权限"
     }
   }
 }

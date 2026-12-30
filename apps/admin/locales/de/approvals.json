@@ -127,7 +127,8 @@
       "documents": "Dokumente",
       "noDocuments": "Dieser Anfrage wurden keine Dokumente beigefügt.",
       "creatorAccessTitle": "Vollständiger Organisationszugriff",
-      "creatorAccess": "Der Ersteller wird Administrator der Organisation und erhält alle Berechtigungen darin."
+      "creatorAccess": "Der Ersteller wird Administrator der Organisation und erhält alle Berechtigungen darin.",
+      "ai": "KI-Prüfung"
     },
     "accessSummary": {
       "title": "Übersicht des beantragten Zugriffs",
@@ -190,6 +191,89 @@
       "reasonRequired": "Geben Sie einen Grund für die Ablehnung an.",
       "confirmApprove": "Genehmigen",
       "confirmReject": "Ablehnen"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "KI-Prüfung",
+      "starting": "Wird gestartet…",
+      "running": "KI-Prüfung läuft…",
+      "completed": "KI-Prüfung abgeschlossen",
+      "retry": "KI-Prüfung erneut versuchen"
+    },
+    "toast": {
+      "completed": "KI-Prüfung abgeschlossen",
+      "failed": "KI-Prüfung konnte nicht abgeschlossen werden"
+    },
+    "empty": {
+      "title": "Noch keine KI-Prüfung",
+      "description": "Die prüfende Person kann eine KI-Prüfung starten, um Adresse, Dokumente und Angaben zu verifizieren."
+    },
+    "running": {
+      "title": "KI-Prüfung läuft",
+      "description": "Sie läuft im Hintergrund und dauert meist ein bis zwei Minuten. Sie können die Seite verlassen und später zurückkehren."
+    },
+    "failed": {
+      "title": "KI-Prüfung konnte nicht abgeschlossen werden",
+      "description": "Prüfen Sie den Antrag manuell oder versuchen Sie die KI-Prüfung erneut."
+    },
+    "counts": "{pass} bestanden · {warn} zu prüfen · {fail} fehlgeschlagen",
+    "completedAt": "abgeschlossen {date}",
+    "disclaimer": "Automatische Prüfungen zur Unterstützung Ihrer Entscheidung. Die Entscheidung treffen Sie.",
+    "recommendation": {
+      "APPROVE": "Kann genehmigt werden",
+      "MANUAL_REVIEW": "Genauer prüfen",
+      "REJECT": "Ablehnung empfohlen"
+    },
+    "verdict": {
+      "PASS": "Bestanden",
+      "WARN": "Prüfen",
+      "FAIL": "Fehlgeschlagen",
+      "NOT_APPLICABLE": "Entfällt"
+    },
+    "sections": {
+      "summary": "Zusammenfassung",
+      "concerns": "Bedenken",
+      "strengths": "Stärken",
+      "questions": "Bei der antragstellenden Person nachfragen",
+      "address": "Adresse",
+      "documents": "Dokumente",
+      "otherChecks": "Weitere Prüfungen"
+    },
+    "address": {
+      "none": "Keine Adresse angegeben",
+      "postalCodeExists": "Postleitzahl existiert",
+      "postalCodeMatchesCity": "Postleitzahl passt zur Stadt",
+      "postalCodeMatchesState": "Postleitzahl passt zum Bundesland",
+      "cityStateCountryConsistent": "Stadt, Bundesland und Land passen zusammen",
+      "streetAddressComplete": "Straßenadresse ist vollständig",
+      "matchesAddressProof": "Stimmt mit dem Adressnachweis überein"
+    },
+    "document": {
+      "uploadedAs": "Hochgeladen als {slot}",
+      "detectedAs": "Erkannt als: {type}",
+      "rightDocumentType": "Richtiges Dokument für dieses Feld",
+      "legible": "Lesbar",
+      "notExpired": "Gültig, nicht abgelaufen",
+      "noSignsOfTampering": "Keine Anzeichen von Manipulation",
+      "detailsMatchApplication": "Angaben stimmen mit dem Antrag überein",
+      "extracted": "Angaben im Dokument",
+      "field": "Feld",
+      "value": "Wert",
+      "match": "Stimmt mit dem Antrag überein"
+    },
+    "match": {
+      "YES": "Stimmt überein",
+      "NO": "Stimmt nicht überein",
+      "NOT_IN_FORM": "Nicht im Formular"
+    },
+    "category": {
+      "IDENTITY": "Identität",
+      "BUSINESS": "Unternehmen",
+      "EMPLOYMENT": "Beschäftigung",
+      "CONTACT": "Kontakt",
+      "CONSISTENCY": "Stimmigkeit",
+      "PERMISSIONS": "Berechtigungen"
     }
   }
 }

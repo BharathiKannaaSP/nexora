@@ -130,7 +130,8 @@ declare const messages: {
       "documents": "Documents",
       "noDocuments": "No documents were attached to this request.",
       "creatorAccessTitle": "Full organization access",
-      "creatorAccess": "The creator becomes the organization's admin, with every permission in it."
+      "creatorAccess": "The creator becomes the organization's admin, with every permission in it.",
+      "ai": "AI review"
     },
     "accessSummary": {
       "title": "Requested access summary",
@@ -193,6 +194,89 @@ declare const messages: {
       "reasonRequired": "Give a reason for the rejection.",
       "confirmApprove": "Approve",
       "confirmReject": "Reject"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "AI review",
+      "starting": "Starting…",
+      "running": "AI review running…",
+      "completed": "AI review completed",
+      "retry": "Retry AI review"
+    },
+    "toast": {
+      "completed": "AI review completed",
+      "failed": "AI review couldn't finish"
+    },
+    "empty": {
+      "title": "No AI review yet",
+      "description": "The request's reviewer can run one AI review to verify its address, documents and details."
+    },
+    "running": {
+      "title": "AI review in progress",
+      "description": "It runs in the background and usually takes a minute or two. You can leave this page and come back."
+    },
+    "failed": {
+      "title": "AI review couldn't finish",
+      "description": "Review this request manually, or retry the AI review."
+    },
+    "counts": "{pass} passed · {warn} to check · {fail} failed",
+    "completedAt": "completed {date}",
+    "disclaimer": "Automated checks to support your decision. You make the final call.",
+    "recommendation": {
+      "APPROVE": "Looks good to approve",
+      "MANUAL_REVIEW": "Needs a closer look",
+      "REJECT": "Recommend rejecting"
+    },
+    "verdict": {
+      "PASS": "Passed",
+      "WARN": "Check",
+      "FAIL": "Failed",
+      "NOT_APPLICABLE": "N/A"
+    },
+    "sections": {
+      "summary": "Summary",
+      "concerns": "Concerns",
+      "strengths": "Strengths",
+      "questions": "Ask the applicant",
+      "address": "Address",
+      "documents": "Documents",
+      "otherChecks": "Other checks"
+    },
+    "address": {
+      "none": "No address given",
+      "postalCodeExists": "Postal code exists",
+      "postalCodeMatchesCity": "Postal code matches the city",
+      "postalCodeMatchesState": "Postal code matches the state",
+      "cityStateCountryConsistent": "City, state and country agree",
+      "streetAddressComplete": "Street address is complete",
+      "matchesAddressProof": "Matches the address proof"
+    },
+    "document": {
+      "uploadedAs": "Uploaded as {slot}",
+      "detectedAs": "Looks like: {type}",
+      "rightDocumentType": "Right document for this slot",
+      "legible": "Legible",
+      "notExpired": "Valid, not expired",
+      "noSignsOfTampering": "No signs of tampering",
+      "detailsMatchApplication": "Details match the application",
+      "extracted": "Details found on the document",
+      "field": "Field",
+      "value": "Value",
+      "match": "Matches the application"
+    },
+    "match": {
+      "YES": "Matches",
+      "NO": "Doesn't match",
+      "NOT_IN_FORM": "Not in form"
+    },
+    "category": {
+      "IDENTITY": "Identity",
+      "BUSINESS": "Business",
+      "EMPLOYMENT": "Employment",
+      "CONTACT": "Contact",
+      "CONSISTENCY": "Consistency",
+      "PERMISSIONS": "Permissions"
     }
   }
 };

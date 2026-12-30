@@ -28,6 +28,7 @@ import {
   useOrganizationPermissions,
   usePermissions,
 } from "@/features/bootstrap/bootstrap-provider"
+import { useDirection } from "@/hooks/use-direction"
 import { useLocaleParams } from "@/hooks/use-locale-params"
 import { DASHBOARD_PATH } from "@/lib/bootstrap/bootstrap-path"
 import { href } from "@/lib/i18n/config"
@@ -82,8 +83,11 @@ export const AppSidebar = ({ badges = {} }: AppSidebarProps) => {
     [country, permissions, organizationPermissions]
   )
 
+  // In right-to-left languages the sidebar belongs on the right edge.
+  const side = useDirection() === "rtl" ? "right" : "left"
+
   return (
-    <Sidebar>
+    <Sidebar side={side}>
       <SidebarHeader className="gap-1 px-4 py-4">
         <BrandLogo href={href(country, lang)} />
         <span className="text-xs text-sidebar-foreground/70">

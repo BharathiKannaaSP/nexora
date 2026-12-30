@@ -127,7 +127,8 @@
       "documents": "Documenti",
       "noDocuments": "Nessun documento è stato allegato a questa richiesta.",
       "creatorAccessTitle": "Accesso completo all'organizzazione",
-      "creatorAccess": "Il creatore diventa amministratore dell'organizzazione, con tutte le relative autorizzazioni."
+      "creatorAccess": "Il creatore diventa amministratore dell'organizzazione, con tutte le relative autorizzazioni.",
+      "ai": "Revisione IA"
     },
     "accessSummary": {
       "title": "Riepilogo dell'accesso richiesto",
@@ -190,6 +191,89 @@
       "reasonRequired": "Indica un motivo per il rifiuto.",
       "confirmApprove": "Approva",
       "confirmReject": "Rifiuta"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Revisione IA",
+      "starting": "Avvio…",
+      "running": "Revisione IA in corso…",
+      "completed": "Revisione IA completata",
+      "retry": "Riprova la revisione IA"
+    },
+    "toast": {
+      "completed": "Revisione IA completata",
+      "failed": "La revisione IA non è stata completata"
+    },
+    "empty": {
+      "title": "Nessuna revisione IA",
+      "description": "Il revisore della richiesta può avviare una revisione IA per verificare indirizzo, documenti e dati."
+    },
+    "running": {
+      "title": "Revisione IA in corso",
+      "description": "Viene eseguita in background e di solito richiede uno o due minuti. Puoi lasciare la pagina e tornare."
+    },
+    "failed": {
+      "title": "La revisione IA non è stata completata",
+      "description": "Esamina la richiesta manualmente o riprova la revisione IA."
+    },
+    "counts": "{pass} superati · {warn} da verificare · {fail} non superati",
+    "completedAt": "completata {date}",
+    "disclaimer": "Controlli automatici a supporto della tua decisione. La decisione finale è tua.",
+    "recommendation": {
+      "APPROVE": "Sembra approvabile",
+      "MANUAL_REVIEW": "Da esaminare meglio",
+      "REJECT": "Si consiglia il rifiuto"
+    },
+    "verdict": {
+      "PASS": "Superato",
+      "WARN": "Verifica",
+      "FAIL": "Non superato",
+      "NOT_APPLICABLE": "N/D"
+    },
+    "sections": {
+      "summary": "Riepilogo",
+      "concerns": "Criticità",
+      "strengths": "Punti di forza",
+      "questions": "Da chiedere al richiedente",
+      "address": "Indirizzo",
+      "documents": "Documenti",
+      "otherChecks": "Altri controlli"
+    },
+    "address": {
+      "none": "Nessun indirizzo indicato",
+      "postalCodeExists": "Il CAP esiste",
+      "postalCodeMatchesCity": "Il CAP corrisponde alla città",
+      "postalCodeMatchesState": "Il CAP corrisponde alla regione",
+      "cityStateCountryConsistent": "Città, regione e paese coincidono",
+      "streetAddressComplete": "L'indirizzo è completo",
+      "matchesAddressProof": "Corrisponde alla prova di residenza"
+    },
+    "document": {
+      "uploadedAs": "Caricato come {slot}",
+      "detectedAs": "Sembra: {type}",
+      "rightDocumentType": "Documento corretto per questo campo",
+      "legible": "Leggibile",
+      "notExpired": "Valido, non scaduto",
+      "noSignsOfTampering": "Nessun segno di manomissione",
+      "detailsMatchApplication": "I dati corrispondono alla richiesta",
+      "extracted": "Dati trovati nel documento",
+      "field": "Campo",
+      "value": "Valore",
+      "match": "Corrisponde alla richiesta"
+    },
+    "match": {
+      "YES": "Corrisponde",
+      "NO": "Non corrisponde",
+      "NOT_IN_FORM": "Non nel modulo"
+    },
+    "category": {
+      "IDENTITY": "Identità",
+      "BUSINESS": "Azienda",
+      "EMPLOYMENT": "Impiego",
+      "CONTACT": "Contatto",
+      "CONSISTENCY": "Coerenza",
+      "PERMISSIONS": "Permessi"
     }
   }
 }

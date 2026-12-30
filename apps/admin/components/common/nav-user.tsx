@@ -25,6 +25,7 @@ import {
 } from "@nexora/ui/components/sidebar"
 
 import { useBootstrap } from "@/features/bootstrap/bootstrap-provider"
+import { useDirection } from "@/hooks/use-direction"
 import { useSignOut } from "@/hooks/use-sign-out"
 
 const UserSummary = ({
@@ -45,7 +46,7 @@ const UserSummary = ({
       )}
       <AvatarFallback className="rounded-lg">{initials}</AvatarFallback>
     </Avatar>
-    <div className="grid min-w-0 flex-1 text-left text-sm leading-tight">
+    <div className="grid min-w-0 flex-1 text-start text-sm leading-tight">
       <span className="truncate font-medium text-foreground" title={fullName}>
         {fullName}
       </span>
@@ -62,6 +63,7 @@ const UserSummary = ({
 export const NavUser = () => {
   const { account } = useBootstrap()
   const { isMobile } = useSidebar()
+  const direction = useDirection()
   const t = useTranslations("dashboard")
   const { signOut, isPending } = useSignOut()
 
@@ -90,11 +92,11 @@ export const NavUser = () => {
             }
           >
             {summary}
-            <EllipsisVertical aria-hidden="true" className="ml-auto size-4" />
+            <EllipsisVertical aria-hidden="true" className="ms-auto size-4" />
           </DropdownMenuTrigger>
           <DropdownMenuContent
             className="w-(--anchor-width) min-w-56"
-            side={isMobile ? "bottom" : "right"}
+            side={isMobile ? "bottom" : direction === "rtl" ? "left" : "right"}
             align="end"
             sideOffset={4}
           >

@@ -47,6 +47,15 @@
     "outbox:dev": {
       "cache": false,
       "persistent": true
+    },
+    "@nexora/ai-service#dev": {
+      "cache": false,
+      "persistent": true,
+      "with": ["@nexora/ai-service#worker:dev"]
+    },
+    "worker:dev": {
+      "cache": false,
+      "persistent": true
     }
   }
 }

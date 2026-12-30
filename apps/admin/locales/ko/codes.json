@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "이 요청은 이미 처리되었습니다",
   "APPROVAL_FORBIDDEN": "더 이상 이 요청을 검토할 수 없습니다",
   "APPROVAL_COUNTRY_FORBIDDEN": "이 국가에서는 이 요청에 접근할 수 없습니다",
-  "APPROVAL_REQUEST_INCOMPLETE": "이 요청에는 승인에 필요한 정보가 없습니다"
+  "APPROVAL_REQUEST_INCOMPLETE": "이 요청에는 승인에 필요한 정보가 없습니다",
+  "AI_REVIEW": {
+    "QUEUED": "AI 검토를 시작했습니다"
+  },
+  "AI_REVIEW_EXISTS": "이 요청에는 이미 AI 검토가 있습니다",
+  "AI_REVIEW_FORBIDDEN": "요청 담당 검토자만 AI 검토를 시작할 수 있습니다",
+  "AI_REVIEW_UNAVAILABLE": "지금은 AI 검토를 시작할 수 없습니다. 나중에 다시 시도하세요."
 }

@@ -11,4 +11,7 @@ export const KAFKA_TOPICS = {
   // organization-service → user-service (permissions) and auth-service
   // (systemRole): someone became a member of an organization.
   ORGANIZATION_MEMBERSHIP_CREATED: "organization.membership.created",
+  // ai-service API → ai-service worker (Python): run an AI review of an
+  // onboarding request in the background. Payload: { reviewId }.
+  AI_REVIEW_REQUESTED: "ai.review.requested",
 } as const

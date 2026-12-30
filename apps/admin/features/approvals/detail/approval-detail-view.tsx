@@ -3,6 +3,7 @@ import type { ApprovalDetail } from "@nexora/shared/types/approvals"
 
 import { withSearchParams } from "@/lib/url/search-params"
 
+import { AiReviewWatcher } from "./ai-review-watcher"
 import { ApprovalAccessSummary } from "./approval-access-summary"
 import { ApprovalAdditionalInfo } from "./approval-additional-info"
 import { ApprovalDecisionBar } from "./approval-decision-bar"
@@ -32,6 +33,7 @@ export const ApprovalDetailView = ({
   typeListHref,
 }: ApprovalDetailViewProps) => (
   <>
+    <AiReviewWatcher status={approval.aiReview?.status} />
     <ApprovalDetailHeader
       approval={approval}
       listHref={listHref}

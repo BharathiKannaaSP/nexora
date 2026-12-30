@@ -1,6 +1,7 @@
 import type { Request, RequestHandler, Response } from "express"
 
 import {
+  aiReviewQuerySchema,
   approvalDetailQuerySchema,
   approvalRequestParamsSchema,
   approvalSummaryQuerySchema,
@@ -13,6 +14,7 @@ import {
   requireUserId,
 } from "@nexora/shared/express/require-user-id"
 
+import { startAiReview } from "./ai-review-service"
 import { getApprovalDetail } from "./approval-detail-service"
 import { getApprovalSummary, listApprovals } from "./approvals-service"
 
@@ -65,5 +67,18 @@ export const getApproval: RequestHandler = asyncHandler(
       "AGGREGATE.APPROVAL.SUCCESS",
       data
     )
+  }
+)
+
+/** The AI review button: queues the review; it runs in the background. */
+export const postAiReview: RequestHandler = asyncHandler(
+  async (req: Request, res: Response) => {
+    const userId = requireUserId(req, ACCESS_TOKEN_REQUIRED)
+
+    const params = approvalRequestParamsSchema.parse(req.params)
+    const query = aiReviewQuerySchema.parse(req.query)
+    const data = await startAiReview(userId, params, query)
+
+    return sendSuccess(res, 202, "AI review started", "AI_REVIEW.QUEUED", data)
   }
 )

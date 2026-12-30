@@ -112,5 +112,11 @@
   "APPROVAL_ALREADY_DECIDED": "Over deze aanvraag is al beslist",
   "APPROVAL_FORBIDDEN": "U kunt deze aanvraag niet meer beoordelen",
   "APPROVAL_COUNTRY_FORBIDDEN": "U hebt in dit land geen toegang tot deze aanvraag",
-  "APPROVAL_REQUEST_INCOMPLETE": "Deze aanvraag mist gegevens die nodig zijn om haar goed te keuren"
+  "APPROVAL_REQUEST_INCOMPLETE": "Deze aanvraag mist gegevens die nodig zijn om haar goed te keuren",
+  "AI_REVIEW": {
+    "QUEUED": "AI-beoordeling gestart"
+  },
+  "AI_REVIEW_EXISTS": "Deze aanvraag heeft al een AI-beoordeling",
+  "AI_REVIEW_FORBIDDEN": "Alleen de beoordelaar van de aanvraag kan een AI-beoordeling starten",
+  "AI_REVIEW_UNAVAILABLE": "De AI-beoordeling kan nu niet worden gestart. Probeer het later opnieuw."
 }

@@ -127,7 +127,8 @@
       "documents": "Documentos",
       "noDocuments": "No se adjuntaron documentos a esta solicitud.",
       "creatorAccessTitle": "Acceso completo a la organización",
-      "creatorAccess": "El creador se convierte en administrador de la organización, con todos sus permisos."
+      "creatorAccess": "El creador se convierte en administrador de la organización, con todos sus permisos.",
+      "ai": "Revisión con IA"
     },
     "accessSummary": {
       "title": "Resumen del acceso solicitado",
@@ -190,6 +191,89 @@
       "reasonRequired": "Indica un motivo para el rechazo.",
       "confirmApprove": "Aprobar",
       "confirmReject": "Rechazar"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Revisión con IA",
+      "starting": "Iniciando…",
+      "running": "Revisión con IA en curso…",
+      "completed": "Revisión con IA completada",
+      "retry": "Reintentar revisión con IA"
+    },
+    "toast": {
+      "completed": "Revisión con IA completada",
+      "failed": "La revisión con IA no pudo terminar"
+    },
+    "empty": {
+      "title": "Aún no hay revisión con IA",
+      "description": "El revisor de la solicitud puede ejecutar una revisión con IA para verificar la dirección, los documentos y los datos."
+    },
+    "running": {
+      "title": "Revisión con IA en curso",
+      "description": "Se ejecuta en segundo plano y suele tardar uno o dos minutos. Puedes salir de esta página y volver."
+    },
+    "failed": {
+      "title": "La revisión con IA no pudo terminar",
+      "description": "Revisa esta solicitud manualmente o reintenta la revisión con IA."
+    },
+    "counts": "{pass} superadas · {warn} por revisar · {fail} fallidas",
+    "completedAt": "completada {date}",
+    "disclaimer": "Comprobaciones automáticas para apoyar tu decisión. La decisión final es tuya.",
+    "recommendation": {
+      "APPROVE": "Parece lista para aprobar",
+      "MANUAL_REVIEW": "Necesita una revisión más detallada",
+      "REJECT": "Se recomienda rechazar"
+    },
+    "verdict": {
+      "PASS": "Superada",
+      "WARN": "Revisar",
+      "FAIL": "Fallida",
+      "NOT_APPLICABLE": "N/A"
+    },
+    "sections": {
+      "summary": "Resumen",
+      "concerns": "Problemas",
+      "strengths": "Puntos fuertes",
+      "questions": "Preguntar al solicitante",
+      "address": "Dirección",
+      "documents": "Documentos",
+      "otherChecks": "Otras comprobaciones"
+    },
+    "address": {
+      "none": "No se indicó dirección",
+      "postalCodeExists": "El código postal existe",
+      "postalCodeMatchesCity": "El código postal corresponde a la ciudad",
+      "postalCodeMatchesState": "El código postal corresponde al estado",
+      "cityStateCountryConsistent": "Ciudad, estado y país coinciden",
+      "streetAddressComplete": "La dirección está completa",
+      "matchesAddressProof": "Coincide con el comprobante de domicilio"
+    },
+    "document": {
+      "uploadedAs": "Subido como {slot}",
+      "detectedAs": "Parece: {type}",
+      "rightDocumentType": "Documento correcto para este apartado",
+      "legible": "Legible",
+      "notExpired": "Vigente, no caducado",
+      "noSignsOfTampering": "Sin indicios de manipulación",
+      "detailsMatchApplication": "Los datos coinciden con la solicitud",
+      "extracted": "Datos encontrados en el documento",
+      "field": "Campo",
+      "value": "Valor",
+      "match": "Coincide con la solicitud"
+    },
+    "match": {
+      "YES": "Coincide",
+      "NO": "No coincide",
+      "NOT_IN_FORM": "No está en el formulario"
+    },
+    "category": {
+      "IDENTITY": "Identidad",
+      "BUSINESS": "Empresa",
+      "EMPLOYMENT": "Empleo",
+      "CONTACT": "Contacto",
+      "CONSISTENCY": "Coherencia",
+      "PERMISSIONS": "Permisos"
     }
   }
 }

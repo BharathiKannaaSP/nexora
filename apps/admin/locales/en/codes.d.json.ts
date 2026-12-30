@@ -115,6 +115,12 @@ declare const messages: {
   "APPROVAL_ALREADY_DECIDED": "This request has already been decided",
   "APPROVAL_FORBIDDEN": "You can no longer review this request",
   "APPROVAL_COUNTRY_FORBIDDEN": "You don't have access to this request in this country",
-  "APPROVAL_REQUEST_INCOMPLETE": "This request is missing details needed to approve it"
+  "APPROVAL_REQUEST_INCOMPLETE": "This request is missing details needed to approve it",
+  "AI_REVIEW": {
+    "QUEUED": "AI review started"
+  },
+  "AI_REVIEW_EXISTS": "This request already has an AI review",
+  "AI_REVIEW_FORBIDDEN": "Only the request's reviewer can start an AI review",
+  "AI_REVIEW_UNAVAILABLE": "AI review can't be started right now. Try again later."
 };
 export default messages;

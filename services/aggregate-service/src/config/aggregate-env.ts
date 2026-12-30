@@ -19,6 +19,8 @@ const envSchema = z.object({
   ORGANIZATION_SERVICE_URL: z.url(),
   // Signs CloudFront URLs for private S3 files, e.g. avatars.
   MEDIA_SERVICE_URL: z.url(),
+  // AI review of onboarding requests (Python).
+  AI_SERVICE_URL: z.url().default("http://localhost:4007"),
 
   // Per downstream call, so one slow service can't hold the whole response.
   SERVICE_TIMEOUT_MS: z.coerce.number().int().positive().default(3000),
