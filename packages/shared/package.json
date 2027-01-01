@@ -23,6 +23,7 @@
   "devDependencies": {
     "@nexora/eslint-config": "workspace:*",
     "@nexora/typescript-config": "workspace:*",
+    "@nexora/schemas": "workspace:*" ,
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.5",
     "eslint": "^10",
@@ -30,6 +31,7 @@
     "zod": "^4.6.5"
   },
   "exports": {
+    "./config/*": "./src/config/*.ts",
     "./constants/*": "./src/constants/*.ts",
     "./express/*": "./src/express/*.ts",
     "./types/*": "./src/types/*.ts"

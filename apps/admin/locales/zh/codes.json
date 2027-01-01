@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "您的管理员访问申请已保存"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "您的组织申请已提交"
+    },
+    "ORGANIZATION_FILE_INVALID": "有文件无法使用，请重新上传",
+    "ORGANIZATION_FILE_DUPLICATE": "每个文件只能使用一次",
+    "NO_REVIEWER_AVAILABLE": "目前还没有可审核此请求的审核人。请稍后重试或联系支持团队。",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "您加入组织的申请已提交"
+    },
+    "APPROVAL_APPROVED": "申请已批准",
+    "APPROVAL_REJECTED": "申请已拒绝"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "不允许此文件类型",
     "FILE_TOO_LARGE": "文件过大",
     "UPLOAD_NOT_FOUND": "未找到上传的文件或已过期，请重试",
-    "UPLOAD_FAILED": "文件上传失败，请重试"
+    "UPLOAD_FAILED": "文件上传失败，请重试",
+    "UPLOAD": {
+      "DELETED": "文件已删除"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "未找到组织申请",
     "REQUEST_INCOMPLETE": "此申请缺少必填信息",
     "NOT_FOUND": "未找到组织"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "未找到组织",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "审批已加载。"
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "审批数量已加载。"
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "无法使用此头像，请重新上传。",
+  "APPROVAL_NOT_FOUND": "此申请不存在或未分配给您",
+  "APPROVAL_ALREADY_DECIDED": "此申请已处理",
+  "APPROVAL_FORBIDDEN": "您已无法审核此申请",
+  "APPROVAL_COUNTRY_FORBIDDEN": "您无权在此国家/地区访问此申请",
+  "APPROVAL_REQUEST_INCOMPLETE": "此申请缺少批准所需的信息",
+  "AI_REVIEW": {
+    "QUEUED": "AI 审核已启动"
+  },
+  "AI_REVIEW_EXISTS": "此申请已有 AI 审核",
+  "AI_REVIEW_FORBIDDEN": "只有该申请的审核人可以启动 AI 审核",
+  "AI_REVIEW_UNAVAILABLE": "现在无法启动 AI 审核，请稍后重试。"
 }

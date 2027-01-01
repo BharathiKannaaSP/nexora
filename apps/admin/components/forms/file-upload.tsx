@@ -2,11 +2,18 @@
 
 import { FileText, ImageUp, Paperclip, X } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
-import { useEffect, useId, useMemo, useRef, useState } from "react"
+import { useId, useRef, useState } from "react"
 import type { ControllerRenderProps } from "react-hook-form"
+
 import { Button } from "@nexora/ui/components/button"
+import { Spinner } from "@nexora/ui/components/spinner"
 import { cn } from "@nexora/ui/lib/utils"
+
+import { useObjectUrl } from "@/hooks/use-object-url"
+
+import { DeleteFileDialog } from "./delete-file-dialog"
 import type { FieldConfig } from "./form-types"
+import { formatFileSize } from "./format-file-size"
 
 interface FileUploadProps {
   fieldConfig: FieldConfig
@@ -19,42 +26,22 @@ interface FileUploadProps {
   invalid?: boolean
 }
 
-const formatSize = (bytes: number, locale?: string) => {
-  const units = ["byte", "kilobyte", "megabyte"] as const
-  let value = bytes
-  let unit = 0
-  while (value >= 1024 && unit < units.length - 1) {
-    value /= 1024
-    unit++
-  }
-  return new Intl.NumberFormat(locale, {
-    style: "unit",
-    unit: units[unit],
-    unitDisplay: "short",
-    maximumFractionDigits: unit === 0 ? 0 : 1,
-  }).format(value)
+/** A file uploaded earlier and put back in the form, e.g. a SavedFile. */
+interface SavedFileValue {
+  originalFileName: string
+  sizeBytes?: number
 }
 
-/** An object URL for an image file, revoked when it changes or unmounts. */
-const useImagePreview = (file: File | undefined) => {
-  const url = useMemo(
-    () =>
-      file?.type.startsWith("image/") ? URL.createObjectURL(file) : undefined,
-    [file]
-  )
-  useEffect(
-    () => () => {
-      if (url) URL.revokeObjectURL(url)
-    },
-    [url]
-  )
-  return url
-}
+const isSavedFileValue = (value: unknown): value is SavedFileValue =>
+  typeof value === "object" &&
+  value !== null &&
+  typeof (value as SavedFileValue).originalFileName === "string"
 
 /**
  * A file picker for EntityForm. With `maxFiles` 1 (the default) the value is
- * a File or undefined, otherwise a File[]. Type and size are left to the
- * form's schema, so its translated errors show under the field.
+ * a File, a file saved earlier (shown by name, see SavedFileValue) or
+ * undefined; otherwise a File[]. Type and size are left to the form's schema,
+ * so its translated errors show under the field.
  */
 const FileUpload = ({
   fieldConfig,
@@ -83,12 +70,25 @@ const FileUpload = ({
       ? [field.value]
       : []
   const firstFile = files[0]
-  const preview = useImagePreview(multiple ? undefined : firstFile)
+  // A thumbnail for a single picked image.
+  const preview = useObjectUrl(
+    !multiple && firstFile?.type.startsWith("image/") ? firstFile : undefined
+  )
+
+  // What the single-file field shows: the picked File, or the saved file.
+  const savedFile =
+    !multiple && isSavedFileValue(field.value) ? field.value : undefined
+  const shown = firstFile
+    ? { name: firstFile.name, size: firstFile.size }
+    : savedFile
+      ? { name: savedFile.originalFileName, size: savedFile.sizeBytes }
+      : undefined
   const isFull = files.length >= maxFiles
 
   const isImageUpload =
     !!fieldConfig.accept?.length &&
     fieldConfig.accept.every((type) => type.startsWith("image/"))
+
   const Icon = fieldConfig.uploadIcon ?? (isImageUpload ? ImageUp : FileText)
 
   const setFiles = (picked: File[]) => {
@@ -102,10 +102,30 @@ const FileUpload = ({
   }
 
   const removeFile = (index: number) => {
-    field.onChange(multiple ? files.filter((_, i) => i !== index) : undefined)
+    // null, not undefined: react-hook-form shows a field's default value for
+    // undefined, so a saved file would come straight back.
+    field.onChange(multiple ? files.filter((_, i) => i !== index) : null)
     field.onBlur()
     // The same file can be picked again after removing it.
     if (inputRef.current) inputRef.current.value = ""
+  }
+
+  // A saved file can be deleted for good (see onDeleteSavedFile): ask first,
+  // and clear the field only once it's gone.
+  const [confirmDelete, setConfirmDelete] = useState(false)
+  const [deleting, setDeleting] = useState(false)
+  const deletesSavedFile = !!savedFile && !!fieldConfig.onDeleteSavedFile
+
+  const requestRemove = () => {
+    if (deletesSavedFile) setConfirmDelete(true)
+    else removeFile(0)
+  }
+
+  const deleteSavedFile = async () => {
+    setDeleting(true)
+    const deleted = await fieldConfig.onDeleteSavedFile!(field.value)
+    setDeleting(false)
+    if (deleted) removeFile(0)
   }
 
   const openPicker = () => {
@@ -133,22 +153,33 @@ const FileUpload = ({
     },
   }
 
+  // Rendered by every variant, so the dialog goes with it.
   const nativeInput = (
-    <input
-      {...inputProps}
-      ref={inputRef}
-      type="file"
-      name={field.name}
-      className="sr-only"
-      tabIndex={-1}
-      multiple={multiple}
-      accept={fieldConfig.accept?.join(",")}
-      disabled={disabled}
-      onChange={(event) => {
-        setFiles(Array.from(event.target.files ?? []))
-        event.target.value = ""
-      }}
-    />
+    <>
+      {deletesSavedFile && shown && (
+        <DeleteFileDialog
+          open={confirmDelete}
+          onOpenChange={setConfirmDelete}
+          name={shown.name}
+          onConfirm={deleteSavedFile}
+        />
+      )}
+      <input
+        {...inputProps}
+        ref={inputRef}
+        type="file"
+        name={field.name}
+        className="sr-only"
+        tabIndex={-1}
+        multiple={multiple}
+        accept={fieldConfig.accept?.join(",")}
+        disabled={disabled}
+        onChange={(event) => {
+          setFiles(Array.from(event.target.files ?? []))
+          event.target.value = ""
+        }}
+      />
+    </>
   )
 
   const fileList = multiple && files.length > 0 && (
@@ -159,9 +190,11 @@ const FileUpload = ({
           className="flex items-center gap-2 rounded-sm border border-input px-2.5 py-1.5 text-sm"
         >
           <Paperclip className="size-4 shrink-0 text-muted-foreground" />
-          <span className="min-w-0 flex-1 truncate">{file.name}</span>
+          <span className="min-w-0 flex-1 truncate" title={file.name}>
+            {file.name}
+          </span>
           <span className="shrink-0 text-xs text-muted-foreground">
-            {formatSize(file.size, locale)}
+            {formatFileSize(file.size, locale)}
           </span>
           <Button
             type="button"
@@ -197,23 +230,24 @@ const FileUpload = ({
           <span
             className={cn(
               "min-w-0 flex-1 truncate",
-              !firstFile && "text-muted-foreground"
+              !shown && "text-muted-foreground"
             )}
+            title={multiple || !shown ? undefined : shown.name}
           >
-            {multiple || !firstFile
+            {multiple || !shown
               ? (fieldConfig.placeholder ?? t("noFile"))
-              : firstFile.name}
+              : shown.name}
           </span>
-          {!multiple && firstFile && (
+          {!multiple && shown && (
             <Button
               type="button"
               variant="ghost"
               size="icon-xs"
-              disabled={disabled}
-              onClick={() => removeFile(0)}
-              aria-label={t("remove", { name: firstFile.name })}
+              disabled={disabled || deleting}
+              onClick={requestRemove}
+              aria-label={t("remove", { name: shown.name })}
             >
-              <X />
+              {deleting ? <Spinner aria-hidden="true" /> : <X />}
             </Button>
           )}
           <Button
@@ -224,7 +258,7 @@ const FileUpload = ({
             onClick={openPicker}
             aria-describedby={inputProps["aria-describedby"]}
           >
-            {firstFile && !multiple ? t("replace") : t("browse")}
+            {shown && !multiple ? t("replace") : t("browse")}
           </Button>
         </div>
         {fileList}
@@ -264,7 +298,7 @@ const FileUpload = ({
           disabled={disabled || (multiple && isFull)}
           onClick={openPicker}
           aria-label={
-            !multiple && firstFile
+            !multiple && shown
               ? `${t("replace")}: ${fieldConfig.label}`
               : `${title}: ${fieldConfig.label}`
           }
@@ -275,7 +309,7 @@ const FileUpload = ({
           }
         />
 
-        {!multiple && firstFile ? (
+        {!multiple && shown ? (
           <>
             {preview ? (
               // eslint-disable-next-line @next/next/no-img-element -- a local blob: preview
@@ -292,22 +326,26 @@ const FileUpload = ({
                 className={cn("text-primary", isCompact ? "size-6" : "size-8")}
               />
             )}
-            <p className="w-full truncate px-6 text-sm font-medium">
-              {firstFile.name}
+            <p
+              className="w-full truncate px-6 text-sm font-medium"
+              title={shown.name}
+            >
+              {shown.name}
             </p>
             <p className="text-xs text-muted-foreground">
-              {formatSize(firstFile.size, locale)} · {t("clickToReplace")}
+              {shown.size ? `${formatFileSize(shown.size, locale)} · ` : ""}
+              {t("clickToReplace")}
             </p>
             <Button
               type="button"
               variant="ghost"
               size="icon-xs"
               className="absolute top-1.5 right-1.5 z-10"
-              disabled={disabled}
-              onClick={() => removeFile(0)}
-              aria-label={t("remove", { name: firstFile.name })}
+              disabled={disabled || deleting}
+              onClick={requestRemove}
+              aria-label={t("remove", { name: shown.name })}
             >
-              <X />
+              {deleting ? <Spinner aria-hidden="true" /> : <X />}
             </Button>
           </>
         ) : (

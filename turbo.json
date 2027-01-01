@@ -38,7 +38,22 @@
       "env": ["USER_DATABASE_URL"],
       "with": ["@nexora/user-service#outbox:dev"]
     },
+    "@nexora/organization-service#dev": {
+      "cache": false,
+      "persistent": true,
+      "env": ["ORGANIZATION_DATABASE_URL"],
+      "with": ["@nexora/organization-service#outbox:dev"]
+    },
     "outbox:dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "@nexora/ai-service#dev": {
+      "cache": false,
+      "persistent": true,
+      "with": ["@nexora/ai-service#worker:dev"]
+    },
+    "worker:dev": {
       "cache": false,
       "persistent": true
     }

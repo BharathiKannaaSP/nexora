@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "title": "Aprovações",
+    "description": "Revise e tome providências sobre as solicitações que precisam da sua aprovação."
+  },
+  "listLabel": "Solicitações",
+  "you": "Você",
+  "unknownUser": "Usuário desconhecido",
+  "unknownSubject": "uma organização",
+  "stats": {
+    "total": "Total: {status}",
+    "totalAll": "Total de solicitações",
+    "requests": "Solicitações",
+    "overdue": "Atrasadas",
+    "needsAttention": "Precisa de atenção"
+  },
+  "tabs": {
+    "label": "Tipos de solicitação",
+    "all": "Todas"
+  },
+  "filters": {
+    "search": "Pesquisar solicitações…",
+    "searchLabel": "Pesquisar solicitações por nome, e-mail ou organização",
+    "status": "Status",
+    "priority": "Prioridade",
+    "all": "Todas"
+  },
+  "columns": {
+    "request": "Solicitação",
+    "type": "Tipo",
+    "submittedBy": "Enviada por",
+    "assignedTo": "Atribuída a",
+    "priority": "Prioridade",
+    "submittedOn": "Enviada em",
+    "status": "Status",
+    "actions": "Ações"
+  },
+  "types": {
+    "ADMIN_ACCESS": {
+      "tab": "Solicitações de administrador",
+      "badge": "Solicitação de administrador",
+      "title": "Solicitação de acesso de administrador",
+      "subtitle": "{name} solicitou acesso de administrador da plataforma"
+    },
+    "CREATE_ORG": {
+      "tab": "Solicitações de organização",
+      "badge": "Organização",
+      "title": "Criação de organização",
+      "subtitle": "{name} solicitou a criação de {subject}"
+    },
+    "JOIN_ORG": {
+      "tab": "Solicitações de membros",
+      "badge": "Solicitação de membro",
+      "title": "Solicitação de participação",
+      "subtitle": "{name} solicitou participar de {subject}"
+    }
+  },
+  "status": {
+    "ALL": "Todos os status",
+    "PENDING": "Pendente",
+    "UNDER_REVIEW": "Em análise",
+    "APPROVED": "Aprovada",
+    "REJECTED": "Rejeitada",
+    "WITHDRAWN": "Retirada"
+  },
+  "priority": {
+    "HIGH": "Alta",
+    "MEDIUM": "Média",
+    "LOW": "Baixa"
+  },
+  "actions": {
+    "view": "Ver solicitação"
+  },
+  "empty": {
+    "title": "Tudo em dia",
+    "description": "Não há solicitações atribuídas a você no momento.",
+    "filteredTitle": "Nenhuma solicitação correspondente",
+    "filteredDescription": "Tente outro status, prioridade ou pesquisa."
+  },
+  "forbidden": {
+    "title": "Acesso negado",
+    "description": "Você não tem permissão para revisar aprovações neste país.",
+    "otherCountry": "Você não tem acesso para revisar esta solicitação neste país."
+  },
+  "detail": {
+    "metadata": {
+      "title": "Detalhes da solicitação"
+    },
+    "breadcrumb": {
+      "label": "Trilha de navegação",
+      "details": "Detalhes da solicitação"
+    },
+    "back": "Voltar para {list}",
+    "requestId": "ID da solicitação: {id}",
+    "action": {
+      "pending": "Aguardando sua ação",
+      "assigned": "Atribuída a você em {date}",
+      "decided": "Por {name} em {date}"
+    },
+    "overview": {
+      "title": "Visão geral da solicitação",
+      "summary": {
+        "ADMIN_ACCESS": "{name} solicitou acesso de administrador da plataforma em {countries}.",
+        "CREATE_ORG": "{name} solicitou a criação da organização {subject}.",
+        "JOIN_ORG": "{name} solicitou participar da organização {subject}."
+      },
+      "requestedBy": "Solicitada por",
+      "email": "Endereço de e-mail",
+      "subject": {
+        "ADMIN_ACCESS": "Organização atual",
+        "CREATE_ORG": "Organização proposta",
+        "JOIN_ORG": "Organização"
+      },
+      "countries": "Países",
+      "jobTitle": "Cargo",
+      "department": "Departamento",
+      "employeeId": "ID do funcionário",
+      "requestedOn": "Solicitada em",
+      "assignedTo": "Atribuída a",
+      "you": "Você ({name})",
+      "reviewedBy": "Revisada por"
+    },
+    "tabs": {
+      "label": "Seções da solicitação",
+      "details": "Detalhes",
+      "access": "Acesso solicitado",
+      "documents": "Documentos",
+      "noDocuments": "Nenhum documento foi anexado a esta solicitação.",
+      "creatorAccessTitle": "Acesso total à organização",
+      "creatorAccess": "O criador se torna o administrador da organização, com todas as permissões dela.",
+      "ai": "Revisão com IA"
+    },
+    "accessSummary": {
+      "title": "Resumo do acesso solicitado",
+      "description": {
+        "ADMIN_ACCESS": "O solicitante está pedindo estas permissões da plataforma.",
+        "CREATE_ORG": "Como administrador da organização, o criador recebe estas permissões.",
+        "JOIN_ORG": "O membro está pedindo acesso a estas áreas da organização."
+      },
+      "more": "+{count, number} a mais",
+      "moreDescription": "Acesso adicional"
+    },
+    "progress": {
+      "title": "Andamento da solicitação",
+      "stages": {
+        "submitted": "Solicitação enviada",
+        "review": "Em análise",
+        "decision": "Aprovação / rejeição",
+        "completed": "Concluída"
+      },
+      "states": {
+        "done": "Concluído",
+        "current": "Etapa atual",
+        "pending": "Pendente",
+        "rejected": "Interrompido"
+      },
+      "assigned": "Atribuída a {name} em {date}"
+    },
+    "additional": {
+      "title": "Informações adicionais",
+      "sla": "Tempo de resposta",
+      "onTime": "No prazo",
+      "industry": "Setor",
+      "size": "Tamanho da organização",
+      "website": "Site",
+      "members": "Membros",
+      "country": "País",
+      "joiningDate": "Data de entrada",
+      "reviewComment": "Comentário do revisor"
+    },
+    "decision": {
+      "note": {
+        "ADMIN_ACCESS": "A aprovação concede as permissões de administrador solicitadas. O solicitante verá sua decisão na página de integração.",
+        "CREATE_ORG": "A aprovação cria a organização com o solicitante como administrador. O solicitante verá sua decisão na página de integração.",
+        "JOIN_ORG": "A aprovação adiciona o solicitante à organização com o acesso solicitado. O solicitante verá sua decisão na página de integração."
+      },
+      "approve": "Aprovar solicitação",
+      "reject": "Rejeitar solicitação",
+      "approveTitle": "Aprovar esta solicitação?",
+      "approveDescription": {
+        "ADMIN_ACCESS": "O solicitante se torna administrador com as permissões que pediu.",
+        "CREATE_ORG": "A organização é criada e o solicitante se torna o administrador dela.",
+        "JOIN_ORG": "O solicitante entra na organização com o acesso que pediu."
+      },
+      "rejectTitle": "Rejeitar esta solicitação?",
+      "rejectDescription": "O solicitante verá seu motivo na página de integração.",
+      "comment": "Comentário (opcional)",
+      "commentPlaceholder": "Adicione uma observação para o registro",
+      "reason": "Motivo da rejeição",
+      "reasonPlaceholder": "Explique o que está faltando ou por que a solicitação não pode ser aprovada",
+      "reasonRequired": "Informe um motivo para a rejeição.",
+      "confirmApprove": "Aprovar",
+      "confirmReject": "Rejeitar"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Revisão com IA",
+      "starting": "Iniciando…",
+      "running": "Revisão com IA em andamento…",
+      "completed": "Revisão com IA concluída",
+      "retry": "Tentar revisão com IA novamente"
+    },
+    "toast": {
+      "completed": "Revisão com IA concluída",
+      "failed": "Não foi possível concluir a revisão com IA"
+    },
+    "empty": {
+      "title": "Ainda não há revisão com IA",
+      "description": "O revisor da solicitação pode executar uma revisão com IA para verificar endereço, documentos e dados."
+    },
+    "running": {
+      "title": "Revisão com IA em andamento",
+      "description": "Ela roda em segundo plano e costuma levar um ou dois minutos. Você pode sair desta página e voltar depois."
+    },
+    "failed": {
+      "title": "Não foi possível concluir a revisão com IA",
+      "description": "Revise esta solicitação manualmente ou tente a revisão com IA novamente."
+    },
+    "counts": "{pass} aprovadas · {warn} a verificar · {fail} reprovadas",
+    "completedAt": "concluída {date}",
+    "disclaimer": "Verificações automáticas para apoiar sua decisão. A decisão final é sua.",
+    "recommendation": {
+      "APPROVE": "Parece pronta para aprovar",
+      "MANUAL_REVIEW": "Precisa de uma análise mais atenta",
+      "REJECT": "Recomenda-se rejeitar"
+    },
+    "verdict": {
+      "PASS": "Aprovada",
+      "WARN": "Verificar",
+      "FAIL": "Reprovada",
+      "NOT_APPLICABLE": "N/A"
+    },
+    "sections": {
+      "summary": "Resumo",
+      "concerns": "Pontos de atenção",
+      "strengths": "Pontos fortes",
+      "questions": "Perguntar ao solicitante",
+      "address": "Endereço",
+      "documents": "Documentos",
+      "otherChecks": "Outras verificações"
+    },
+    "address": {
+      "none": "Nenhum endereço informado",
+      "postalCodeExists": "O CEP existe",
+      "postalCodeMatchesCity": "O CEP corresponde à cidade",
+      "postalCodeMatchesState": "O CEP corresponde ao estado",
+      "cityStateCountryConsistent": "Cidade, estado e país coincidem",
+      "streetAddressComplete": "O endereço está completo",
+      "matchesAddressProof": "Corresponde ao comprovante de endereço"
+    },
+    "document": {
+      "uploadedAs": "Enviado como {slot}",
+      "detectedAs": "Parece ser: {type}",
+      "rightDocumentType": "Documento certo para este campo",
+      "legible": "Legível",
+      "notExpired": "Válido, não vencido",
+      "noSignsOfTampering": "Sem sinais de adulteração",
+      "detailsMatchApplication": "Os dados conferem com a solicitação",
+      "extracted": "Dados encontrados no documento",
+      "field": "Campo",
+      "value": "Valor",
+      "match": "Confere com a solicitação"
+    },
+    "match": {
+      "YES": "Confere",
+      "NO": "Não confere",
+      "NOT_IN_FORM": "Fora do formulário"
+    },
+    "category": {
+      "IDENTITY": "Identidade",
+      "BUSINESS": "Empresa",
+      "EMPLOYMENT": "Emprego",
+      "CONTACT": "Contato",
+      "CONSISTENCY": "Coerência",
+      "PERMISSIONS": "Permissões"
+    }
+  }
+}

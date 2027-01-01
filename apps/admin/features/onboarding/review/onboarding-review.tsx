@@ -1,16 +1,5 @@
 "use client"
 
-import { useBootstrap } from "@/features/bootstrap/bootstrap-provider"
-import type { AdminAccessRequest } from "@nexora/shared/types/onboarding"
-import { Banner } from "@nexora/ui/components/banner"
-import { Button } from "@nexora/ui/components/button"
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "@nexora/ui/components/card"
-import { cn } from "@nexora/ui/lib/utils"
 import {
   Activity,
   Bell,
@@ -25,18 +14,40 @@ import {
   FileText,
   FileX,
   Hash,
-  type LucideIcon,
   UserRound,
   UserRoundCheck,
   X,
+  type LucideIcon,
 } from "lucide-react"
 import { useFormatter, useTranslations } from "next-intl"
-import { useId, useState, type ReactNode } from "react"
+import { useId, useState } from "react"
+
+import type {
+  AdminAccessRequest,
+  CreateOrganizationFormDetails,
+  JoinOrganizationFormDetails,
+} from "@nexora/shared/types/onboarding"
+import type { OrganizationDirectoryEntry } from "@nexora/shared/types/organization"
+import { Banner } from "@nexora/ui/components/banner"
+import { Button } from "@nexora/ui/components/button"
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@nexora/ui/components/card"
+import { cn } from "@nexora/ui/lib/utils"
+
+import { DetailRow } from "@/components/common/page/detail-row"
+import { useBootstrap } from "@/features/bootstrap/bootstrap-provider"
+import { useHydrated } from "@/hooks/use-hydrated"
+import { useLocaleParams } from "@/hooks/use-locale-params"
+
 import {
   PATH_KEYS,
   reviewOutcome,
-  reviewStageState,
   reviewStages,
+  reviewStageState,
   type ReviewOutcome,
   type ReviewStageState,
 } from "./review-status"
@@ -88,24 +99,6 @@ const STAGE_CAPTION_CLASSES: Record<ReviewStageState, string> = {
   rejected: "text-destructive",
 }
 
-const DetailRow = ({
-  icon: Icon,
-  label,
-  children,
-}: {
-  icon: LucideIcon
-  label: string
-  children: ReactNode
-}) => (
-  <div className="flex items-center justify-between gap-4 py-2.5">
-    <dt className="flex items-center gap-3 text-muted-foreground">
-      <Icon className="size-4 shrink-0" aria-hidden="true" />
-      {label}
-    </dt>
-    <dd className="min-w-0 truncate text-end font-medium">{children}</dd>
-  </div>
-)
-
 const NextStep = ({
   icon: Icon,
   iconClassName,
@@ -136,29 +129,52 @@ const NextStep = ({
 interface OnboardingReviewProps {
   /** The BECOME_ADMIN path's request; left out on the other paths. */
   adminAccessRequest?: AdminAccessRequest | null
+  /** The CREATE_ORGANIZATION path's request; left out on the other paths. */
+  organizationRequest?: CreateOrganizationFormDetails | null
+  /** The JOIN_ORGANIZATION path's request; left out on the other paths. */
+  joinRequest?: JoinOrganizationFormDetails | null
+  /** The organization the join request is for, from the directory. */
+  joinOrganization?: OrganizationDirectoryEntry | null
 }
 
 const OnboardingReview = ({
   adminAccessRequest = null,
+  organizationRequest = null,
+  joinRequest = null,
+  joinOrganization = null,
 }: OnboardingReviewProps) => {
   const t = useTranslations("onboarding")
   const format = useFormatter()
-  const { account, onboarding } = useBootstrap()
+  const { account, user, onboarding } = useBootstrap()
+  const { country: urlCountry } = useLocaleParams()
   const [showSubmitted, setShowSubmitted] = useState(false)
   const submittedId = useId()
+  const hydrated = useHydrated()
 
-  const request = adminAccessRequest
+  // The request of the chosen path.
+  const request =
+    onboarding?.selectedPath === "BECOME_ADMIN"
+      ? adminAccessRequest
+      : onboarding?.selectedPath === "CREATE_ORGANIZATION"
+        ? organizationRequest
+        : onboarding?.selectedPath === "JOIN_ORGANIZATION"
+          ? joinRequest
+          : null
 
   const outcome = reviewOutcome(onboarding, request?.status ?? null)
   const heroKey = HERO_KEYS[outcome]
   const { file: FileIcon, title: TitleIcon } = OUTCOME_ICONS[outcome]
 
   const submittedAt = request?.submittedAt ?? onboarding?.submittedAt ?? null
+  // Formatted on the client only: Node's ICU data can disagree with the
+  // browser's (e.g. "PM" vs "오후"), which breaks hydration.
   const formatDateTime = (value: string) =>
-    format.dateTime(new Date(value), {
-      dateStyle: "medium",
-      timeStyle: "short",
-    })
+    hydrated
+      ? format.dateTime(new Date(value), {
+          dateStyle: "medium",
+          timeStyle: "short",
+        })
+      : ""
 
   const rejectionReason =
     request?.reviewComment ?? onboarding?.rejectionReason ?? null
@@ -375,7 +391,18 @@ const OnboardingReview = ({
 
       <div id={submittedId} hidden={!showSubmitted}>
         {showSubmitted && (
-          <SubmittedInformation adminAccessRequest={adminAccessRequest} />
+          <SubmittedInformation
+            applicant={{
+              name: `${account.firstName} ${account.lastName}`,
+              email: account.email,
+              profile: user,
+            }}
+            documentCountryCode={(user?.bioCountry || urlCountry).toUpperCase()}
+            adminAccessRequest={adminAccessRequest}
+            organizationRequest={organizationRequest}
+            joinRequest={joinRequest}
+            joinOrganization={joinOrganization}
+          />
         )}
       </div>
 

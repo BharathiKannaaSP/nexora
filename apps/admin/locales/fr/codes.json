@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "Votre demande d’accès administrateur a été enregistrée"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Votre demande d’organisation a été envoyée"
+    },
+    "ORGANIZATION_FILE_INVALID": "Un fichier n'a pas pu être utilisé. Veuillez le téléverser à nouveau",
+    "ORGANIZATION_FILE_DUPLICATE": "Chaque fichier ne peut être utilisé qu'une seule fois",
+    "NO_REVIEWER_AVAILABLE": "Aucun réviseur n’est encore disponible pour cette demande. Réessayez plus tard ou contactez le support.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Votre demande pour rejoindre l’organisation a été envoyée"
+    },
+    "APPROVAL_APPROVED": "Demande approuvée",
+    "APPROVAL_REJECTED": "Demande rejetée"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "Ce type de fichier n'est pas autorisé",
     "FILE_TOO_LARGE": "Ce fichier est trop volumineux",
     "UPLOAD_NOT_FOUND": "Le fichier envoyé est introuvable ou a expiré. Veuillez réessayer",
-    "UPLOAD_FAILED": "Le fichier n'a pas pu être envoyé. Veuillez réessayer"
+    "UPLOAD_FAILED": "Le fichier n'a pas pu être envoyé. Veuillez réessayer",
+    "UPLOAD": {
+      "DELETED": "Fichier supprimé"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "Demande d'organisation introuvable",
     "REQUEST_INCOMPLETE": "Il manque des informations obligatoires à cette demande",
     "NOT_FOUND": "Organisation introuvable"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "Organisation introuvable",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "Approbations chargées."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "Nombre d'approbations chargé."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "Cette photo de profil ne peut pas être utilisée. Veuillez l'importer à nouveau.",
+  "APPROVAL_NOT_FOUND": "Cette demande n'existe pas ou ne vous est pas assignée",
+  "APPROVAL_ALREADY_DECIDED": "Une décision a déjà été prise pour cette demande",
+  "APPROVAL_FORBIDDEN": "Vous ne pouvez plus examiner cette demande",
+  "APPROVAL_COUNTRY_FORBIDDEN": "Vous n'avez pas accès à cette demande dans ce pays",
+  "APPROVAL_REQUEST_INCOMPLETE": "Il manque à cette demande des informations nécessaires à son approbation",
+  "AI_REVIEW": {
+    "QUEUED": "Analyse IA lancée"
+  },
+  "AI_REVIEW_EXISTS": "Cette demande a déjà une analyse IA",
+  "AI_REVIEW_FORBIDDEN": "Seul le réviseur de la demande peut lancer une analyse IA",
+  "AI_REVIEW_UNAVAILABLE": "Impossible de lancer l'analyse IA pour le moment. Réessayez plus tard."
 }

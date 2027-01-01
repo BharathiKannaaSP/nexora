@@ -1,5 +1,6 @@
 {
   "languageLabel": "اللغة",
+  "countryLabel": "الدولة",
   "error": {
     "title": "حدث خطأ ما",
     "retry": "حاول مرة أخرى"
@@ -22,7 +23,8 @@
   },
   "form": {
     "invalidField": "يُرجى التحقق من هذا الحقل.",
-    "noResults": "لم يتم العثور على نتائج."
+    "noResults": "لم يتم العثور على نتائج.",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "جارٍ التحميل",
   "closeNotification": "إغلاق الإشعار",
@@ -35,5 +37,37 @@
     "clickToReplace": "انقر للاستبدال",
     "remove": "إزالة {name}",
     "noFile": "لم يتم اختيار ملف"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "النوع",
+      "file": "الملف",
+      "size": "الحجم",
+      "actions": "الإجراءات"
+    },
+    "view": "عرض",
+    "download": "تنزيل",
+    "viewFile": "عرض {name}",
+    "downloadFile": "تنزيل {name}",
+    "deleteTitle": "حذف {name}؟",
+    "deleteDescription": "سيتم حذف الملف نهائيًا. لا يمكن التراجع عن ذلك."
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "ابحث عن مؤسسة بالاسم",
+    "noResults": "لا توجد مؤسسات تطابق «{search}»",
+    "empty": "لا توجد مؤسسات متاحة للانضمام بعد.",
+    "members": "{count, plural, zero {# عضو} one {# عضو} two {# عضوان} few {# أعضاء} many {# عضوًا} other {# عضو}}",
+    "scrollBack": "عرض المؤسسات السابقة",
+    "scrollForward": "عرض المزيد من المؤسسات"
+  },
+  "table": {
+    "showing": "عرض {from, number} إلى {to, number} من أصل {total, number} طلب",
+    "perPage": "{count, number} / صفحة",
+    "rowsPerPage": "عدد الصفوف في الصفحة",
+    "clearFilters": "مسح عوامل التصفية",
+    "pagination": "التنقل بين الصفحات",
+    "previousPage": "الصفحة السابقة",
+    "nextPage": "الصفحة التالية",
+    "goToPage": "الصفحة {page, number}"
   }
 }

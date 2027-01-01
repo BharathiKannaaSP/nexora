@@ -3,6 +3,7 @@
 
 declare const messages: {
   "languageLabel": "Language",
+  "countryLabel": "Country",
   "error": {
     "title": "Something went wrong",
     "retry": "Try again"
@@ -25,7 +26,8 @@ declare const messages: {
   },
   "form": {
     "invalidField": "Please check this field.",
-    "noResults": "No results found."
+    "noResults": "No results found.",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "Loading",
   "closeNotification": "Close notification",
@@ -38,6 +40,38 @@ declare const messages: {
     "clickToReplace": "Click to replace",
     "remove": "Remove {name}",
     "noFile": "No file chosen"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "Type",
+      "file": "File",
+      "size": "Size",
+      "actions": "Actions"
+    },
+    "view": "View",
+    "download": "Download",
+    "viewFile": "View {name}",
+    "downloadFile": "Download {name}",
+    "deleteTitle": "Delete {name}?",
+    "deleteDescription": "The file will be permanently deleted. This can't be undone."
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "Search organization by name",
+    "noResults": "No organizations match “{search}”",
+    "empty": "No organizations are available to join yet.",
+    "members": "{count, plural, one {# member} other {# members}}",
+    "scrollBack": "Show previous organizations",
+    "scrollForward": "Show more organizations"
+  },
+  "table": {
+    "showing": "Showing {from, number} to {to, number} of {total, number} requests",
+    "perPage": "{count, number} / page",
+    "rowsPerPage": "Rows per page",
+    "clearFilters": "Clear filters",
+    "pagination": "Pagination",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "goToPage": "Page {page, number}"
   }
 };
 export default messages;

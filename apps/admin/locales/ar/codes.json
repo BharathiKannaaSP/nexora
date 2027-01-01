@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "تم حفظ طلب صلاحية المسؤول"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "تم إرسال طلب مؤسستك"
+    },
+    "ORGANIZATION_FILE_INVALID": "تعذّر استخدام أحد الملفات. يُرجى تحميله مرة أخرى",
+    "ORGANIZATION_FILE_DUPLICATE": "يمكن استخدام كل ملف مرة واحدة فقط",
+    "NO_REVIEWER_AVAILABLE": "لا يوجد مراجع متاح لهذا الطلب حاليًا. يُرجى المحاولة لاحقًا أو التواصل مع الدعم.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "تم إرسال طلب انضمامك إلى المؤسسة"
+    },
+    "APPROVAL_APPROVED": "تمت الموافقة على الطلب",
+    "APPROVAL_REJECTED": "تم رفض الطلب"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "نوع الملف هذا غير مسموح به",
     "FILE_TOO_LARGE": "هذا الملف كبير جدًا",
     "UPLOAD_NOT_FOUND": "لم يتم العثور على الملف المرفوع أو انتهت صلاحيته. يرجى المحاولة مرة أخرى",
-    "UPLOAD_FAILED": "تعذر رفع الملف. يرجى المحاولة مرة أخرى"
+    "UPLOAD_FAILED": "تعذر رفع الملف. يرجى المحاولة مرة أخرى",
+    "UPLOAD": {
+      "DELETED": "تم حذف الملف"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "لم يتم العثور على طلب المؤسسة",
     "REQUEST_INCOMPLETE": "هذا الطلب يفتقد إلى بيانات مطلوبة",
     "NOT_FOUND": "لم يتم العثور على المؤسسة"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "لم يتم العثور على المؤسسة",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "تم تحميل الموافقات."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "تم تحميل أعداد الموافقات."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "لا يمكن استخدام صورة الملف الشخصي هذه. يرجى رفعها مرة أخرى.",
+  "APPROVAL_NOT_FOUND": "هذا الطلب غير موجود أو غير مُسنَد إليك",
+  "APPROVAL_ALREADY_DECIDED": "تم البت في هذا الطلب بالفعل",
+  "APPROVAL_FORBIDDEN": "لم يعد بإمكانك مراجعة هذا الطلب",
+  "APPROVAL_COUNTRY_FORBIDDEN": "ليس لديك صلاحية الوصول إلى هذا الطلب في هذا البلد",
+  "APPROVAL_REQUEST_INCOMPLETE": "تنقص هذا الطلب تفاصيل مطلوبة للموافقة عليه",
+  "AI_REVIEW": {
+    "QUEUED": "بدأت مراجعة الذكاء الاصطناعي"
+  },
+  "AI_REVIEW_EXISTS": "يوجد لهذا الطلب مراجعة بالذكاء الاصطناعي بالفعل",
+  "AI_REVIEW_FORBIDDEN": "يمكن لمراجع الطلب فقط بدء مراجعة الذكاء الاصطناعي",
+  "AI_REVIEW_UNAVAILABLE": "لا يمكن بدء مراجعة الذكاء الاصطناعي الآن. حاول لاحقًا."
 }

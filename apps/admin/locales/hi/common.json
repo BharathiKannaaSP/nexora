@@ -1,5 +1,6 @@
 {
   "languageLabel": "भाषा",
+  "countryLabel": "देश",
   "error": {
     "title": "कुछ गलत हो गया",
     "retry": "फिर से कोशिश करें"
@@ -22,7 +23,8 @@
   },
   "form": {
     "invalidField": "कृपया इस फ़ील्ड की जाँच करें।",
-    "noResults": "कोई परिणाम नहीं मिला।"
+    "noResults": "कोई परिणाम नहीं मिला।",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "लोड हो रहा है",
   "closeNotification": "सूचना बंद करें",
@@ -35,5 +37,37 @@
     "clickToReplace": "बदलने के लिए क्लिक करें",
     "remove": "{name} हटाएँ",
     "noFile": "कोई फ़ाइल नहीं चुनी गई"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "प्रकार",
+      "file": "फ़ाइल",
+      "size": "आकार",
+      "actions": "कार्रवाइयाँ"
+    },
+    "view": "देखें",
+    "download": "डाउनलोड करें",
+    "viewFile": "{name} देखें",
+    "downloadFile": "{name} डाउनलोड करें",
+    "deleteTitle": "{name} हटाएँ?",
+    "deleteDescription": "फ़ाइल स्थायी रूप से हटा दी जाएगी। इसे पूर्ववत नहीं किया जा सकता।"
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "नाम से संगठन खोजें",
+    "noResults": "“{search}” से मेल खाने वाला कोई संगठन नहीं मिला",
+    "empty": "अभी जुड़ने के लिए कोई संगठन उपलब्ध नहीं है।",
+    "members": "{count, plural, one {# सदस्य} other {# सदस्य}}",
+    "scrollBack": "पिछले संगठन दिखाएँ",
+    "scrollForward": "और संगठन दिखाएँ"
+  },
+  "table": {
+    "showing": "{total, number} में से {from, number} से {to, number} अनुरोध दिखाए जा रहे हैं",
+    "perPage": "{count, number} / पेज",
+    "rowsPerPage": "प्रति पेज पंक्तियाँ",
+    "clearFilters": "फ़िल्टर साफ़ करें",
+    "pagination": "पेज नेविगेशन",
+    "previousPage": "पिछला पेज",
+    "nextPage": "अगला पेज",
+    "goToPage": "पेज {page, number}"
   }
 }

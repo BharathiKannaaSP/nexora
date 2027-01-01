@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "관리자 권한 요청이 저장되었습니다"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "조직 요청이 제출되었습니다"
+    },
+    "ORGANIZATION_FILE_INVALID": "사용할 수 없는 파일이 있습니다. 다시 업로드해 주세요",
+    "ORGANIZATION_FILE_DUPLICATE": "각 파일은 한 번만 사용할 수 있습니다",
+    "NO_REVIEWER_AVAILABLE": "이 요청을 검토할 수 있는 검토자가 아직 없습니다. 나중에 다시 시도하거나 지원팀에 문의하세요.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "조직 참여 요청이 제출되었습니다"
+    },
+    "APPROVAL_APPROVED": "요청이 승인되었습니다",
+    "APPROVAL_REJECTED": "요청이 거절되었습니다"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "허용되지 않는 파일 형식입니다",
     "FILE_TOO_LARGE": "파일이 너무 큽니다",
     "UPLOAD_NOT_FOUND": "업로드를 찾을 수 없거나 만료되었습니다. 다시 시도해 주세요",
-    "UPLOAD_FAILED": "파일을 업로드하지 못했습니다. 다시 시도해 주세요"
+    "UPLOAD_FAILED": "파일을 업로드하지 못했습니다. 다시 시도해 주세요",
+    "UPLOAD": {
+      "DELETED": "파일이 삭제되었습니다"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "조직 요청을 찾을 수 없습니다",
     "REQUEST_INCOMPLETE": "이 요청에 필수 정보가 없습니다",
     "NOT_FOUND": "조직을 찾을 수 없습니다"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "조직을 찾을 수 없습니다",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "승인 목록을 불러왔습니다."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "승인 건수를 불러왔습니다."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "이 프로필 이미지는 사용할 수 없습니다. 다시 업로드해 주세요.",
+  "APPROVAL_NOT_FOUND": "이 요청이 존재하지 않거나 나에게 할당되지 않았습니다",
+  "APPROVAL_ALREADY_DECIDED": "이 요청은 이미 처리되었습니다",
+  "APPROVAL_FORBIDDEN": "더 이상 이 요청을 검토할 수 없습니다",
+  "APPROVAL_COUNTRY_FORBIDDEN": "이 국가에서는 이 요청에 접근할 수 없습니다",
+  "APPROVAL_REQUEST_INCOMPLETE": "이 요청에는 승인에 필요한 정보가 없습니다",
+  "AI_REVIEW": {
+    "QUEUED": "AI 검토를 시작했습니다"
+  },
+  "AI_REVIEW_EXISTS": "이 요청에는 이미 AI 검토가 있습니다",
+  "AI_REVIEW_FORBIDDEN": "요청 담당 검토자만 AI 검토를 시작할 수 있습니다",
+  "AI_REVIEW_UNAVAILABLE": "지금은 AI 검토를 시작할 수 없습니다. 나중에 다시 시도하세요."
 }

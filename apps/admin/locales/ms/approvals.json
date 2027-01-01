@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "title": "Kelulusan",
+    "description": "Semak dan ambil tindakan terhadap permintaan yang memerlukan kelulusan anda."
+  },
+  "listLabel": "Permintaan",
+  "you": "Anda",
+  "unknownUser": "Pengguna tidak diketahui",
+  "unknownSubject": "sebuah organisasi",
+  "stats": {
+    "total": "Jumlah {status}",
+    "totalAll": "Jumlah permintaan",
+    "requests": "Permintaan",
+    "overdue": "Tertunggak",
+    "needsAttention": "Perlu perhatian"
+  },
+  "tabs": {
+    "label": "Jenis permintaan",
+    "all": "Semua"
+  },
+  "filters": {
+    "search": "Cari permintaan…",
+    "searchLabel": "Cari permintaan mengikut nama, e-mel atau organisasi",
+    "status": "Status",
+    "priority": "Keutamaan",
+    "all": "Semua"
+  },
+  "columns": {
+    "request": "Permintaan",
+    "type": "Jenis",
+    "submittedBy": "Dihantar oleh",
+    "assignedTo": "Ditugaskan kepada",
+    "priority": "Keutamaan",
+    "submittedOn": "Dihantar pada",
+    "status": "Status",
+    "actions": "Tindakan"
+  },
+  "types": {
+    "ADMIN_ACCESS": {
+      "tab": "Permintaan pentadbir",
+      "badge": "Permintaan pentadbir",
+      "title": "Permintaan akses pentadbir",
+      "subtitle": "{name} meminta akses pentadbir platform"
+    },
+    "CREATE_ORG": {
+      "tab": "Permintaan organisasi",
+      "badge": "Organisasi",
+      "title": "Penciptaan organisasi",
+      "subtitle": "{name} meminta untuk mencipta {subject}"
+    },
+    "JOIN_ORG": {
+      "tab": "Permintaan ahli",
+      "badge": "Permintaan ahli",
+      "title": "Permintaan sertai sebagai ahli",
+      "subtitle": "{name} meminta untuk menyertai {subject}"
+    }
+  },
+  "status": {
+    "ALL": "Semua status",
+    "PENDING": "Belum selesai",
+    "UNDER_REVIEW": "Sedang disemak",
+    "APPROVED": "Diluluskan",
+    "REJECTED": "Ditolak",
+    "WITHDRAWN": "Ditarik balik"
+  },
+  "priority": {
+    "HIGH": "Tinggi",
+    "MEDIUM": "Sederhana",
+    "LOW": "Rendah"
+  },
+  "actions": {
+    "view": "Lihat permintaan"
+  },
+  "empty": {
+    "title": "Semua sudah selesai",
+    "description": "Tiada permintaan yang ditugaskan kepada anda buat masa ini.",
+    "filteredTitle": "Tiada permintaan yang sepadan",
+    "filteredDescription": "Cuba status, keutamaan atau carian lain."
+  },
+  "forbidden": {
+    "title": "Akses ditolak",
+    "description": "Anda tidak mempunyai kebenaran untuk menyemak kelulusan di negara ini.",
+    "otherCountry": "Anda tiada akses untuk menyemak permintaan ini di negara ini."
+  },
+  "detail": {
+    "metadata": {
+      "title": "Butiran permintaan"
+    },
+    "breadcrumb": {
+      "label": "Serbuk roti",
+      "details": "Butiran permintaan"
+    },
+    "back": "Kembali ke {list}",
+    "requestId": "ID permintaan: {id}",
+    "action": {
+      "pending": "Menunggu tindakan anda",
+      "assigned": "Ditugaskan kepada anda pada {date}",
+      "decided": "Oleh {name} pada {date}"
+    },
+    "overview": {
+      "title": "Gambaran keseluruhan permintaan",
+      "summary": {
+        "ADMIN_ACCESS": "{name} meminta akses pentadbir platform di {countries}.",
+        "CREATE_ORG": "{name} meminta untuk mencipta organisasi {subject}.",
+        "JOIN_ORG": "{name} meminta untuk menyertai organisasi {subject}."
+      },
+      "requestedBy": "Diminta oleh",
+      "email": "Alamat e-mel",
+      "subject": {
+        "ADMIN_ACCESS": "Organisasi semasa",
+        "CREATE_ORG": "Organisasi yang dicadangkan",
+        "JOIN_ORG": "Organisasi"
+      },
+      "countries": "Negara",
+      "jobTitle": "Jawatan",
+      "department": "Jabatan",
+      "employeeId": "ID pekerja",
+      "requestedOn": "Diminta pada",
+      "assignedTo": "Ditugaskan kepada",
+      "you": "Anda ({name})",
+      "reviewedBy": "Disemak oleh"
+    },
+    "tabs": {
+      "label": "Bahagian permintaan",
+      "details": "Butiran",
+      "access": "Akses yang diminta",
+      "documents": "Dokumen",
+      "noDocuments": "Tiada dokumen dilampirkan pada permintaan ini.",
+      "creatorAccessTitle": "Akses penuh organisasi",
+      "creatorAccess": "Pencipta menjadi pentadbir organisasi, dengan setiap kebenaran di dalamnya.",
+      "ai": "Semakan AI"
+    },
+    "accessSummary": {
+      "title": "Ringkasan akses yang diminta",
+      "description": {
+        "ADMIN_ACCESS": "Pemohon meminta kebenaran platform ini.",
+        "CREATE_ORG": "Sebagai pentadbir organisasi, pencipta mendapat kebenaran ini.",
+        "JOIN_ORG": "Ahli meminta akses ke bahagian organisasi ini."
+      },
+      "more": "+{count, number} lagi",
+      "moreDescription": "Akses tambahan"
+    },
+    "progress": {
+      "title": "Kemajuan permintaan",
+      "stages": {
+        "submitted": "Permintaan dihantar",
+        "review": "Sedang disemak",
+        "decision": "Kelulusan / penolakan",
+        "completed": "Selesai"
+      },
+      "states": {
+        "done": "Selesai",
+        "current": "Langkah semasa",
+        "pending": "Belum selesai",
+        "rejected": "Dihentikan"
+      },
+      "assigned": "Ditugaskan kepada {name} pada {date}"
+    },
+    "additional": {
+      "title": "Maklumat tambahan",
+      "sla": "Masa respons",
+      "onTime": "Tepat pada masanya",
+      "industry": "Industri",
+      "size": "Saiz organisasi",
+      "website": "Laman web",
+      "members": "Ahli",
+      "country": "Negara",
+      "joiningDate": "Tarikh menyertai",
+      "reviewComment": "Ulasan penyemak"
+    },
+    "decision": {
+      "note": {
+        "ADMIN_ACCESS": "Meluluskan akan memberikan kebenaran pentadbir yang diminta. Pemohon melihat keputusan anda di halaman onboarding mereka.",
+        "CREATE_ORG": "Meluluskan akan mencipta organisasi dengan pemohon sebagai pentadbirnya. Pemohon melihat keputusan anda di halaman onboarding mereka.",
+        "JOIN_ORG": "Meluluskan akan menambah pemohon ke organisasi dengan akses yang diminta. Pemohon melihat keputusan anda di halaman onboarding mereka."
+      },
+      "approve": "Luluskan permintaan",
+      "reject": "Tolak permintaan",
+      "approveTitle": "Luluskan permintaan ini?",
+      "approveDescription": {
+        "ADMIN_ACCESS": "Pemohon menjadi pentadbir dengan kebenaran yang diminta.",
+        "CREATE_ORG": "Organisasi dicipta dan pemohon menjadi pentadbirnya.",
+        "JOIN_ORG": "Pemohon menyertai organisasi dengan akses yang diminta."
+      },
+      "rejectTitle": "Tolak permintaan ini?",
+      "rejectDescription": "Pemohon melihat sebab anda di halaman onboarding mereka.",
+      "comment": "Ulasan (pilihan)",
+      "commentPlaceholder": "Tambah nota untuk rekod",
+      "reason": "Sebab penolakan",
+      "reasonPlaceholder": "Terangkan apa yang kurang atau mengapa permintaan tidak dapat diluluskan",
+      "reasonRequired": "Berikan sebab penolakan.",
+      "confirmApprove": "Luluskan",
+      "confirmReject": "Tolak"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Semakan AI",
+      "starting": "Memulakan…",
+      "running": "Semakan AI sedang berjalan…",
+      "completed": "Semakan AI selesai",
+      "retry": "Cuba semula semakan AI"
+    },
+    "toast": {
+      "completed": "Semakan AI selesai",
+      "failed": "Semakan AI tidak dapat diselesaikan"
+    },
+    "empty": {
+      "title": "Belum ada semakan AI",
+      "description": "Penyemak permohonan boleh menjalankan satu semakan AI untuk mengesahkan alamat, dokumen dan butirannya."
+    },
+    "running": {
+      "title": "Semakan AI sedang dijalankan",
+      "description": "Ia berjalan di latar belakang dan biasanya mengambil masa seminit dua. Anda boleh meninggalkan halaman ini dan kembali."
+    },
+    "failed": {
+      "title": "Semakan AI tidak dapat diselesaikan",
+      "description": "Semak permohonan ini secara manual, atau cuba semula semakan AI."
+    },
+    "counts": "{pass} lulus · {warn} perlu disemak · {fail} gagal",
+    "completedAt": "selesai {date}",
+    "disclaimer": "Semakan automatik untuk menyokong keputusan anda. Keputusan muktamad di tangan anda.",
+    "recommendation": {
+      "APPROVE": "Nampak sesuai untuk diluluskan",
+      "MANUAL_REVIEW": "Perlu diteliti",
+      "REJECT": "Disyorkan untuk ditolak"
+    },
+    "verdict": {
+      "PASS": "Lulus",
+      "WARN": "Semak",
+      "FAIL": "Gagal",
+      "NOT_APPLICABLE": "T/B"
+    },
+    "sections": {
+      "summary": "Ringkasan",
+      "concerns": "Kebimbangan",
+      "strengths": "Kekuatan",
+      "questions": "Tanya pemohon",
+      "address": "Alamat",
+      "documents": "Dokumen",
+      "otherChecks": "Semakan lain"
+    },
+    "address": {
+      "none": "Tiada alamat diberikan",
+      "postalCodeExists": "Poskod wujud",
+      "postalCodeMatchesCity": "Poskod sepadan dengan bandar",
+      "postalCodeMatchesState": "Poskod sepadan dengan negeri",
+      "cityStateCountryConsistent": "Bandar, negeri dan negara sepadan",
+      "streetAddressComplete": "Alamat jalan lengkap",
+      "matchesAddressProof": "Sepadan dengan bukti alamat"
+    },
+    "document": {
+      "uploadedAs": "Dimuat naik sebagai {slot}",
+      "detectedAs": "Kelihatan seperti: {type}",
+      "rightDocumentType": "Dokumen yang betul untuk ruangan ini",
+      "legible": "Boleh dibaca",
+      "notExpired": "Sah, belum tamat tempoh",
+      "noSignsOfTampering": "Tiada tanda dipalsukan",
+      "detailsMatchApplication": "Butiran sepadan dengan permohonan",
+      "extracted": "Butiran yang ditemui dalam dokumen",
+      "field": "Medan",
+      "value": "Nilai",
+      "match": "Sepadan dengan permohonan"
+    },
+    "match": {
+      "YES": "Sepadan",
+      "NO": "Tidak sepadan",
+      "NOT_IN_FORM": "Tiada dalam borang"
+    },
+    "category": {
+      "IDENTITY": "Identiti",
+      "BUSINESS": "Perniagaan",
+      "EMPLOYMENT": "Pekerjaan",
+      "CONTACT": "Hubungan",
+      "CONSISTENCY": "Konsistensi",
+      "PERMISSIONS": "Kebenaran"
+    }
+  }
+}

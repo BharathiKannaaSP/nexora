@@ -1,13 +1,16 @@
+import cookieParser from "cookie-parser"
+import cors from "cors"
 import express, { Express } from "express"
 import helmet from "helmet"
-import cors from "cors"
-import { env } from "./config/auth-env"
-import cookieParser from "cookie-parser"
-import authRoutes from "./modules/auth-routes"
+
 import {
   createErrorHandler,
   notFoundHandler,
 } from "@nexora/shared/express/error-handler"
+
+import { env } from "./config/auth-env"
+import authRoutes from "./modules/auth-routes"
+import internalRoutes from "./modules/auth-routes"
 
 const app: Express = express()
 
@@ -37,6 +40,7 @@ app.get("/health", (req, res) => {
 })
 
 app.use("/api/v1/auth", authRoutes)
+app.use('/internal/v1', internalRoutes)
 
 app.use(notFoundHandler)
 app.use(createErrorHandler("Auth service"))

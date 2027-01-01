@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "Ihre Anfrage auf Administratorzugriff wurde gespeichert"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Ihre Organisationsanfrage wurde eingereicht"
+    },
+    "ORGANIZATION_FILE_INVALID": "Eine Datei konnte nicht verwendet werden. Bitte laden Sie sie erneut hoch",
+    "ORGANIZATION_FILE_DUPLICATE": "Jede Datei kann nur einmal verwendet werden",
+    "NO_REVIEWER_AVAILABLE": "Für diese Anfrage ist noch kein Prüfer verfügbar. Bitte versuchen Sie es später erneut oder wenden Sie sich an den Support.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Ihre Anfrage zum Beitritt zur Organisation wurde gesendet"
+    },
+    "APPROVAL_APPROVED": "Anfrage genehmigt",
+    "APPROVAL_REJECTED": "Anfrage abgelehnt"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "Dieser Dateityp ist nicht erlaubt",
     "FILE_TOO_LARGE": "Diese Datei ist zu groß",
     "UPLOAD_NOT_FOUND": "Der Upload wurde nicht gefunden oder ist abgelaufen. Bitte versuche es erneut",
-    "UPLOAD_FAILED": "Die Datei konnte nicht hochgeladen werden. Bitte versuche es erneut"
+    "UPLOAD_FAILED": "Die Datei konnte nicht hochgeladen werden. Bitte versuche es erneut",
+    "UPLOAD": {
+      "DELETED": "Datei gelöscht"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "Organisationsanfrage nicht gefunden",
     "REQUEST_INCOMPLETE": "Dieser Anfrage fehlen erforderliche Angaben",
     "NOT_FOUND": "Organisation nicht gefunden"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "Organisation nicht gefunden",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "Genehmigungen geladen."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "Genehmigungszahlen geladen."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "Dieses Profilbild kann nicht verwendet werden. Bitte lade es erneut hoch.",
+  "APPROVAL_NOT_FOUND": "Diese Anfrage existiert nicht oder ist Ihnen nicht zugewiesen",
+  "APPROVAL_ALREADY_DECIDED": "Über diese Anfrage wurde bereits entschieden",
+  "APPROVAL_FORBIDDEN": "Sie können diese Anfrage nicht mehr prüfen",
+  "APPROVAL_COUNTRY_FORBIDDEN": "Sie haben in diesem Land keinen Zugriff auf diese Anfrage",
+  "APPROVAL_REQUEST_INCOMPLETE": "Dieser Anfrage fehlen Angaben, die für die Genehmigung erforderlich sind",
+  "AI_REVIEW": {
+    "QUEUED": "KI-Prüfung gestartet"
+  },
+  "AI_REVIEW_EXISTS": "Für diesen Antrag gibt es bereits eine KI-Prüfung",
+  "AI_REVIEW_FORBIDDEN": "Nur die prüfende Person des Antrags kann eine KI-Prüfung starten",
+  "AI_REVIEW_UNAVAILABLE": "Die KI-Prüfung kann gerade nicht gestartet werden. Versuchen Sie es später erneut."
 }

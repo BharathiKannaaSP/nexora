@@ -1,5 +1,6 @@
 {
   "languageLabel": "Lingua",
+  "countryLabel": "Paese",
   "error": {
     "title": "Si è verificato un errore",
     "retry": "Riprova"
@@ -22,7 +23,8 @@
   },
   "form": {
     "invalidField": "Controlla questo campo.",
-    "noResults": "Nessun risultato trovato."
+    "noResults": "Nessun risultato trovato.",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "Caricamento",
   "closeNotification": "Chiudi notifica",
@@ -35,5 +37,37 @@
     "clickToReplace": "Fai clic per sostituire",
     "remove": "Rimuovi {name}",
     "noFile": "Nessun file selezionato"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "Tipo",
+      "file": "File",
+      "size": "Dimensione",
+      "actions": "Azioni"
+    },
+    "view": "Visualizza",
+    "download": "Scarica",
+    "viewFile": "Visualizza {name}",
+    "downloadFile": "Scarica {name}",
+    "deleteTitle": "Eliminare {name}?",
+    "deleteDescription": "Il file verrà eliminato definitivamente. L'operazione non può essere annullata."
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "Cerca un'organizzazione per nome",
+    "noResults": "Nessuna organizzazione corrisponde a “{search}”",
+    "empty": "Non ci sono ancora organizzazioni disponibili a cui unirsi.",
+    "members": "{count, plural, one {# membro} other {# membri}}",
+    "scrollBack": "Mostra le organizzazioni precedenti",
+    "scrollForward": "Mostra altre organizzazioni"
+  },
+  "table": {
+    "showing": "Visualizzazione da {from, number} a {to, number} di {total, number} richieste",
+    "perPage": "{count, number} / pagina",
+    "rowsPerPage": "Righe per pagina",
+    "clearFilters": "Cancella filtri",
+    "pagination": "Paginazione",
+    "previousPage": "Pagina precedente",
+    "nextPage": "Pagina successiva",
+    "goToPage": "Pagina {page, number}"
   }
 }

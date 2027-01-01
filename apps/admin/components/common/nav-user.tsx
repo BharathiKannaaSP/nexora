@@ -1,5 +1,8 @@
 "use client"
 
+import { EllipsisVertical, LogOut } from "lucide-react"
+import { useTranslations } from "next-intl"
+
 import {
   Avatar,
   AvatarFallback,
@@ -20,30 +23,37 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from "@nexora/ui/components/sidebar"
-import { EllipsisVertical, LogOut } from "lucide-react"
-import { useTranslations } from "next-intl"
-import { useParams } from "next/navigation"
-import { useTransition } from "react"
+
 import { useBootstrap } from "@/features/bootstrap/bootstrap-provider"
-import { logout } from "@/lib/api/auth/logout"
+import { useDirection } from "@/hooks/use-direction"
+import { useSignOut } from "@/hooks/use-sign-out"
 
 const UserSummary = ({
   fullName,
   initials,
   userName,
+  imageUrl,
 }: {
   fullName: string
+  imageUrl: string | null
   initials: string
   userName: string
 }) => (
   <>
     <Avatar className="size-8 rounded-lg after:rounded-lg">
-      <AvatarImage alt={fullName} className="rounded-lg" />
+      {imageUrl && (
+        <AvatarImage src={imageUrl} alt={fullName} className="rounded-lg" />
+      )}
       <AvatarFallback className="rounded-lg">{initials}</AvatarFallback>
     </Avatar>
-    <div className="grid min-w-0 flex-1 text-left text-sm leading-tight">
-      <span className="truncate font-medium text-foreground">{fullName}</span>
-      <span className="truncate text-xs text-muted-foreground">
+    <div className="grid min-w-0 flex-1 text-start text-sm leading-tight">
+      <span className="truncate font-medium text-foreground" title={fullName}>
+        {fullName}
+      </span>
+      <span
+        className="truncate text-xs text-muted-foreground"
+        title={`@${userName}`}
+      >
         @{userName}
       </span>
     </div>
@@ -51,11 +61,11 @@ const UserSummary = ({
 )
 
 export const NavUser = () => {
-  const { country, lang } = useParams<{ country: string; lang: string }>()
   const { account } = useBootstrap()
   const { isMobile } = useSidebar()
+  const direction = useDirection()
   const t = useTranslations("dashboard")
-  const [isPending, startTransition] = useTransition()
+  const { signOut, isPending } = useSignOut()
 
   const fullName = `${account.firstName} ${account.lastName}`.trim()
   const initials =
@@ -65,13 +75,9 @@ export const NavUser = () => {
       fullName={fullName}
       initials={initials}
       userName={account.userName}
+      imageUrl={account.profileImageUrl}
     />
   )
-
-  const handleSignOut = () =>
-    startTransition(async () => {
-      await logout(country, lang)
-    })
 
   return (
     <SidebarMenu>
@@ -86,11 +92,11 @@ export const NavUser = () => {
             }
           >
             {summary}
-            <EllipsisVertical aria-hidden="true" className="ml-auto size-4" />
+            <EllipsisVertical aria-hidden="true" className="ms-auto size-4" />
           </DropdownMenuTrigger>
           <DropdownMenuContent
             className="w-(--anchor-width) min-w-56"
-            side={isMobile ? "bottom" : "right"}
+            side={isMobile ? "bottom" : direction === "rtl" ? "left" : "right"}
             align="end"
             sideOffset={4}
           >
@@ -105,7 +111,7 @@ export const NavUser = () => {
             <DropdownMenuItem
               variant="destructive"
               disabled={isPending}
-              onClick={handleSignOut}
+              onClick={signOut}
             >
               <LogOut aria-hidden="true" />
               {t("userMenu.signOut")}

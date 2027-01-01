@@ -23,9 +23,9 @@ import type {
 } from '@prisma/orm-postgres/contract/types';
 
 export type StorageHash =
-  StorageHashBase<'a6f6940c734b6378e2742ef8dd19cc63dd7e769bec3faecfef8c8ce0b70e61f4'>;
+  StorageHashBase<'2b185ed8dd0f3300ff697a352105e8b725690a8bed73d6153b30140c0b00534a'>;
 export type ExecutionHash =
-  ExecutionHashBase<'a5e3e7fd69c0e815ba0fb37d0251b358b971a945726d41a40c867b5bc880475a'>;
+  ExecutionHashBase<'9fffc340d1e1df5f3a84024891864e160957c3162f8967cd8e9bb9baad87a0d0'>;
 export type ProfileHash =
   ProfileHashBase<'3916f444a8a17ad749191acf9e08dad97d1a327b88c2f1d45d12f240296aa8b2'>;
 
@@ -247,6 +247,30 @@ type FieldTypeOverrides = {
           readonly input: 'PENDING' | 'PROCESSING' | 'PUBLISHED' | 'FAILED';
         };
       };
+      readonly UserPermission: {
+        readonly accessLevel: {
+          readonly output: 'VIEW' | 'CREATE' | 'EDIT' | 'DELETE';
+          readonly input: 'VIEW' | 'CREATE' | 'EDIT' | 'DELETE';
+        };
+        readonly moduleCode: {
+          readonly output:
+            | 'COUNTRY_MANAGEMENT'
+            | 'USER_MANAGEMENT'
+            | 'ORGANIZATION_MANAGEMENT'
+            | 'PRODUCT_MANAGEMENT'
+            | 'INVENTORY_MANAGEMENT'
+            | 'BILLING_MANAGEMENT'
+            | 'ANALYTICS_MANAGEMENT';
+          readonly input:
+            | 'COUNTRY_MANAGEMENT'
+            | 'USER_MANAGEMENT'
+            | 'ORGANIZATION_MANAGEMENT'
+            | 'PRODUCT_MANAGEMENT'
+            | 'INVENTORY_MANAGEMENT'
+            | 'BILLING_MANAGEMENT'
+            | 'ANALYTICS_MANAGEMENT';
+        };
+      };
       readonly UserProfile: {
         readonly gender: {
           readonly output: 'MALE' | 'FEMALE' | 'OTHER' | 'PREFER_NOT_TO_SAY';
@@ -280,6 +304,30 @@ type ColumnTypeOverrides = {
       readonly status: {
         readonly output: 'PENDING' | 'PROCESSING' | 'PUBLISHED' | 'FAILED';
         readonly input: 'PENDING' | 'PROCESSING' | 'PUBLISHED' | 'FAILED';
+      };
+    };
+    readonly UserPermission: {
+      readonly accessLevel: {
+        readonly output: 'VIEW' | 'CREATE' | 'EDIT' | 'DELETE';
+        readonly input: 'VIEW' | 'CREATE' | 'EDIT' | 'DELETE';
+      };
+      readonly moduleCode: {
+        readonly output:
+          | 'COUNTRY_MANAGEMENT'
+          | 'USER_MANAGEMENT'
+          | 'ORGANIZATION_MANAGEMENT'
+          | 'PRODUCT_MANAGEMENT'
+          | 'INVENTORY_MANAGEMENT'
+          | 'BILLING_MANAGEMENT'
+          | 'ANALYTICS_MANAGEMENT';
+        readonly input:
+          | 'COUNTRY_MANAGEMENT'
+          | 'USER_MANAGEMENT'
+          | 'ORGANIZATION_MANAGEMENT'
+          | 'PRODUCT_MANAGEMENT'
+          | 'INVENTORY_MANAGEMENT'
+          | 'BILLING_MANAGEMENT'
+          | 'ANALYTICS_MANAGEMENT';
       };
     };
     readonly UserProfile: {
@@ -324,6 +372,19 @@ export namespace Models {
     updatedAt: FieldOutputTypes['public']['OutboxEvent']['updatedAt'];
     readonly [RelationKeys]?: never;
   };
+  export type public_UserPermission = {
+    accessLevel: FieldOutputTypes['public']['UserPermission']['accessLevel'];
+    countryCode: FieldOutputTypes['public']['UserPermission']['countryCode'];
+    createdAt: FieldOutputTypes['public']['UserPermission']['createdAt'];
+    grantedByUserId: FieldOutputTypes['public']['UserPermission']['grantedByUserId'];
+    id: FieldOutputTypes['public']['UserPermission']['id'];
+    moduleCode: FieldOutputTypes['public']['UserPermission']['moduleCode'];
+    moduleNameSnapshot: FieldOutputTypes['public']['UserPermission']['moduleNameSnapshot'];
+    organizationId: FieldOutputTypes['public']['UserPermission']['organizationId'];
+    sourceRequestId: FieldOutputTypes['public']['UserPermission']['sourceRequestId'];
+    userId: FieldOutputTypes['public']['UserPermission']['userId'];
+    readonly [RelationKeys]?: never;
+  };
   export type public_UserProfile = {
     addressLine1: FieldOutputTypes['public']['UserProfile']['addressLine1'];
     addressLine2: FieldOutputTypes['public']['UserProfile']['addressLine2'];
@@ -349,6 +410,7 @@ export namespace Models {
 export declare const models: {
   public: {
     OutboxEvent: Models.public_OutboxEvent;
+    UserPermission: Models.public_UserPermission;
     UserProfile: Models.public_UserProfile;
   };
 };
@@ -463,6 +525,113 @@ type ContractBase = Omit<
                   readonly name: 'OutboxEvent_status_availableAt_idx_98697328';
                   readonly prefix: 'OutboxEvent_status_availableAt_idx';
                   readonly columns: readonly ['status', 'availableAt'];
+                  readonly unique: false;
+                },
+              ];
+              foreignKeys: readonly [];
+            };
+            readonly UserPermission: {
+              columns: {
+                readonly accessLevel: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: false;
+                  readonly many: false;
+                };
+                readonly countryCode: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: false;
+                  readonly many: false;
+                };
+                readonly createdAt: {
+                  readonly dataType: 'pg/timestamptz';
+                  readonly codecId: 'pg/timestamptz-temporal@1';
+                  readonly nullable: false;
+                  readonly default: { readonly kind: 'function'; readonly expression: 'now()' };
+                  readonly many: false;
+                };
+                readonly grantedByUserId: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: true;
+                  readonly many: false;
+                };
+                readonly id: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: false;
+                  readonly many: false;
+                };
+                readonly moduleCode: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: false;
+                  readonly many: false;
+                };
+                readonly moduleNameSnapshot: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: true;
+                  readonly many: false;
+                };
+                readonly organizationId: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: true;
+                  readonly many: false;
+                };
+                readonly sourceRequestId: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: true;
+                  readonly many: false;
+                };
+                readonly userId: {
+                  readonly dataType: 'pg/text';
+                  readonly codecId: 'pg/text@1';
+                  readonly nullable: false;
+                  readonly many: false;
+                };
+              };
+              primaryKey: { readonly columns: readonly ['id'] };
+              uniques: readonly [];
+              indexes: readonly [
+                {
+                  readonly name: 'UserPermission_country_module_793def4d';
+                  readonly prefix: 'UserPermission_country_module';
+                  readonly columns: readonly ['countryCode', 'moduleCode'];
+                  readonly unique: false;
+                },
+                {
+                  readonly name: 'UserPermission_organizationId_idx_2e17ef41';
+                  readonly prefix: 'UserPermission_organizationId_idx';
+                  readonly columns: readonly ['organizationId'];
+                  readonly unique: false;
+                },
+                {
+                  readonly name: 'UserPermission_organization_key_0360ee30';
+                  readonly prefix: 'UserPermission_organization_key';
+                  readonly columns: readonly [
+                    'userId',
+                    'organizationId',
+                    'moduleCode',
+                    'accessLevel',
+                  ];
+                  readonly where: '"organizationId" IS NOT NULL';
+                  readonly unique: true;
+                },
+                {
+                  readonly name: 'UserPermission_platform_key_0dd62f6d';
+                  readonly prefix: 'UserPermission_platform_key';
+                  readonly columns: readonly ['userId', 'countryCode', 'moduleCode', 'accessLevel'];
+                  readonly where: '"organizationId" IS NULL';
+                  readonly unique: true;
+                },
+                {
+                  readonly name: 'UserPermission_sourceRequestId_idx_949a5766';
+                  readonly prefix: 'UserPermission_sourceRequestId_idx';
+                  readonly columns: readonly ['sourceRequestId'];
                   readonly unique: false;
                 },
               ];
@@ -602,9 +771,25 @@ type ContractBase = Omit<
             };
           };
           readonly valueSet: {
+            readonly AccessLevel: {
+              readonly kind: 'valueSet';
+              readonly values: readonly ['VIEW', 'CREATE', 'EDIT', 'DELETE'];
+            };
             readonly Gender: {
               readonly kind: 'valueSet';
               readonly values: readonly ['MALE', 'FEMALE', 'OTHER', 'PREFER_NOT_TO_SAY'];
+            };
+            readonly ModuleCode: {
+              readonly kind: 'valueSet';
+              readonly values: readonly [
+                'COUNTRY_MANAGEMENT',
+                'USER_MANAGEMENT',
+                'ORGANIZATION_MANAGEMENT',
+                'PRODUCT_MANAGEMENT',
+                'INVENTORY_MANAGEMENT',
+                'BILLING_MANAGEMENT',
+                'ANALYTICS_MANAGEMENT',
+              ];
             };
             readonly OutboxEventStatus: {
               readonly kind: 'valueSet';
@@ -628,6 +813,10 @@ type ContractBase = Omit<
     readonly OutboxEvent: {
       readonly namespace: 'public' & NamespaceId;
       readonly model: 'OutboxEvent';
+    };
+    readonly UserPermission: {
+      readonly namespace: 'public' & NamespaceId;
+      readonly model: 'UserPermission';
     };
     readonly UserProfile: {
       readonly namespace: 'public' & NamespaceId;
@@ -713,6 +902,70 @@ type ContractBase = Omit<
                 readonly publishedAt: { readonly column: 'publishedAt' };
                 readonly status: { readonly column: 'status' };
                 readonly updatedAt: { readonly column: 'updatedAt' };
+              };
+            };
+          };
+          readonly UserPermission: {
+            readonly fields: {
+              readonly accessLevel: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly countryCode: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly createdAt: {
+                readonly nullable: false;
+                readonly type: {
+                  readonly kind: 'scalar';
+                  readonly codecId: 'pg/timestamptz-temporal@1';
+                };
+              };
+              readonly grantedByUserId: {
+                readonly nullable: true;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly id: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly moduleCode: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly moduleNameSnapshot: {
+                readonly nullable: true;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly organizationId: {
+                readonly nullable: true;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly sourceRequestId: {
+                readonly nullable: true;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+              readonly userId: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'pg/text@1' };
+              };
+            };
+            readonly relations: Record<string, never>;
+            readonly storage: {
+              readonly table: 'UserPermission';
+              readonly namespaceId: 'public';
+              readonly fields: {
+                readonly accessLevel: { readonly column: 'accessLevel' };
+                readonly countryCode: { readonly column: 'countryCode' };
+                readonly createdAt: { readonly column: 'createdAt' };
+                readonly grantedByUserId: { readonly column: 'grantedByUserId' };
+                readonly id: { readonly column: 'id' };
+                readonly moduleCode: { readonly column: 'moduleCode' };
+                readonly moduleNameSnapshot: { readonly column: 'moduleNameSnapshot' };
+                readonly organizationId: { readonly column: 'organizationId' };
+                readonly sourceRequestId: { readonly column: 'sourceRequestId' };
+                readonly userId: { readonly column: 'userId' };
               };
             };
           };
@@ -823,6 +1076,15 @@ type ContractBase = Omit<
           };
         };
         readonly enum: {
+          readonly AccessLevel: {
+            readonly codecId: 'pg/text@1';
+            readonly members: readonly [
+              { readonly name: 'VIEW'; readonly value: 'VIEW' },
+              { readonly name: 'CREATE'; readonly value: 'CREATE' },
+              { readonly name: 'EDIT'; readonly value: 'EDIT' },
+              { readonly name: 'DELETE'; readonly value: 'DELETE' },
+            ];
+          };
           readonly Gender: {
             readonly codecId: 'pg/text@1';
             readonly members: readonly [
@@ -830,6 +1092,21 @@ type ContractBase = Omit<
               { readonly name: 'FEMALE'; readonly value: 'FEMALE' },
               { readonly name: 'OTHER'; readonly value: 'OTHER' },
               { readonly name: 'PREFER_NOT_TO_SAY'; readonly value: 'PREFER_NOT_TO_SAY' },
+            ];
+          };
+          readonly ModuleCode: {
+            readonly codecId: 'pg/text@1';
+            readonly members: readonly [
+              { readonly name: 'COUNTRY_MANAGEMENT'; readonly value: 'COUNTRY_MANAGEMENT' },
+              { readonly name: 'USER_MANAGEMENT'; readonly value: 'USER_MANAGEMENT' },
+              {
+                readonly name: 'ORGANIZATION_MANAGEMENT';
+                readonly value: 'ORGANIZATION_MANAGEMENT';
+              },
+              { readonly name: 'PRODUCT_MANAGEMENT'; readonly value: 'PRODUCT_MANAGEMENT' },
+              { readonly name: 'INVENTORY_MANAGEMENT'; readonly value: 'INVENTORY_MANAGEMENT' },
+              { readonly name: 'BILLING_MANAGEMENT'; readonly value: 'BILLING_MANAGEMENT' },
+              { readonly name: 'ANALYTICS_MANAGEMENT'; readonly value: 'ANALYTICS_MANAGEMENT' },
             ];
           };
           readonly OutboxEventStatus: {
@@ -850,11 +1127,26 @@ type ContractBase = Omit<
           };
         };
         readonly enumMemberTypes?: {
+          readonly AccessLevel: readonly [
+            { readonly name: 'VIEW'; readonly value: 'VIEW' },
+            { readonly name: 'CREATE'; readonly value: 'CREATE' },
+            { readonly name: 'EDIT'; readonly value: 'EDIT' },
+            { readonly name: 'DELETE'; readonly value: 'DELETE' },
+          ];
           readonly Gender: readonly [
             { readonly name: 'MALE'; readonly value: 'MALE' },
             { readonly name: 'FEMALE'; readonly value: 'FEMALE' },
             { readonly name: 'OTHER'; readonly value: 'OTHER' },
             { readonly name: 'PREFER_NOT_TO_SAY'; readonly value: 'PREFER_NOT_TO_SAY' },
+          ];
+          readonly ModuleCode: readonly [
+            { readonly name: 'COUNTRY_MANAGEMENT'; readonly value: 'COUNTRY_MANAGEMENT' },
+            { readonly name: 'USER_MANAGEMENT'; readonly value: 'USER_MANAGEMENT' },
+            { readonly name: 'ORGANIZATION_MANAGEMENT'; readonly value: 'ORGANIZATION_MANAGEMENT' },
+            { readonly name: 'PRODUCT_MANAGEMENT'; readonly value: 'PRODUCT_MANAGEMENT' },
+            { readonly name: 'INVENTORY_MANAGEMENT'; readonly value: 'INVENTORY_MANAGEMENT' },
+            { readonly name: 'BILLING_MANAGEMENT'; readonly value: 'BILLING_MANAGEMENT' },
+            { readonly name: 'ANALYTICS_MANAGEMENT'; readonly value: 'ANALYTICS_MANAGEMENT' },
           ];
           readonly OutboxEventStatus: readonly [
             { readonly name: 'PENDING'; readonly value: 'PENDING' },
@@ -916,6 +1208,14 @@ type ContractBase = Omit<
           readonly ref: {
             readonly entry: 'OutboxEvent';
             readonly field: 'updatedAt';
+            readonly namespace: 'public';
+          };
+        },
+        {
+          readonly onCreate: { readonly id: 'cuid2'; readonly kind: 'generator' };
+          readonly ref: {
+            readonly entry: 'UserPermission';
+            readonly field: 'id';
             readonly namespace: 'public';
           };
         },

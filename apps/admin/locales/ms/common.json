@@ -1,5 +1,6 @@
 {
   "languageLabel": "Bahasa",
+  "countryLabel": "Negara",
   "error": {
     "title": "Berlaku ralat",
     "retry": "Cuba lagi"
@@ -22,7 +23,8 @@
   },
   "form": {
     "invalidField": "Sila semak medan ini.",
-    "noResults": "Tiada hasil ditemui."
+    "noResults": "Tiada hasil ditemui.",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "Memuatkan",
   "closeNotification": "Tutup pemberitahuan",
@@ -35,5 +37,37 @@
     "clickToReplace": "Klik untuk ganti",
     "remove": "Alih keluar {name}",
     "noFile": "Tiada fail dipilih"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "Jenis",
+      "file": "Fail",
+      "size": "Saiz",
+      "actions": "Tindakan"
+    },
+    "view": "Lihat",
+    "download": "Muat turun",
+    "viewFile": "Lihat {name}",
+    "downloadFile": "Muat turun {name}",
+    "deleteTitle": "Padam {name}?",
+    "deleteDescription": "Fail akan dipadam secara kekal. Tindakan ini tidak boleh dibuat asal."
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "Cari organisasi mengikut nama",
+    "noResults": "Tiada organisasi yang sepadan dengan “{search}”",
+    "empty": "Belum ada organisasi yang boleh disertai.",
+    "members": "{count, plural, other {# ahli}}",
+    "scrollBack": "Tunjukkan organisasi sebelumnya",
+    "scrollForward": "Tunjukkan lebih banyak organisasi"
+  },
+  "table": {
+    "showing": "Menunjukkan {from, number} hingga {to, number} daripada {total, number} permintaan",
+    "perPage": "{count, number} / halaman",
+    "rowsPerPage": "Baris setiap halaman",
+    "clearFilters": "Kosongkan penapis",
+    "pagination": "Penomboran halaman",
+    "previousPage": "Halaman sebelumnya",
+    "nextPage": "Halaman seterusnya",
+    "goToPage": "Halaman {page, number}"
   }
 }

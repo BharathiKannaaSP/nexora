@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "title": "Genehmigungen",
+    "description": "Prüfen Sie Anfragen, die Ihre Genehmigung erfordern, und ergreifen Sie Maßnahmen."
+  },
+  "listLabel": "Anfragen",
+  "you": "Sie",
+  "unknownUser": "Unbekannter Benutzer",
+  "unknownSubject": "eine Organisation",
+  "stats": {
+    "total": "Gesamt: {status}",
+    "totalAll": "Anfragen gesamt",
+    "requests": "Anfragen",
+    "overdue": "Überfällig",
+    "needsAttention": "Handlungsbedarf"
+  },
+  "tabs": {
+    "label": "Anfragetypen",
+    "all": "Alle"
+  },
+  "filters": {
+    "search": "Anfragen suchen…",
+    "searchLabel": "Anfragen nach Name, E-Mail oder Organisation suchen",
+    "status": "Status",
+    "priority": "Priorität",
+    "all": "Alle"
+  },
+  "columns": {
+    "request": "Anfrage",
+    "type": "Typ",
+    "submittedBy": "Eingereicht von",
+    "assignedTo": "Zugewiesen an",
+    "priority": "Priorität",
+    "submittedOn": "Eingereicht am",
+    "status": "Status",
+    "actions": "Aktionen"
+  },
+  "types": {
+    "ADMIN_ACCESS": {
+      "tab": "Admin-Anfragen",
+      "badge": "Admin-Anfrage",
+      "title": "Anfrage auf Administratorzugriff",
+      "subtitle": "{name} hat Plattform-Administratorzugriff beantragt"
+    },
+    "CREATE_ORG": {
+      "tab": "Organisationsanfragen",
+      "badge": "Organisation",
+      "title": "Organisationserstellung",
+      "subtitle": "{name} hat beantragt, {subject} zu erstellen"
+    },
+    "JOIN_ORG": {
+      "tab": "Mitgliedsanfragen",
+      "badge": "Mitgliedsanfrage",
+      "title": "Beitrittsanfrage",
+      "subtitle": "{name} hat eine Beitrittsanfrage für {subject} gestellt"
+    }
+  },
+  "status": {
+    "ALL": "Alle Status",
+    "PENDING": "Ausstehend",
+    "UNDER_REVIEW": "In Prüfung",
+    "APPROVED": "Genehmigt",
+    "REJECTED": "Abgelehnt",
+    "WITHDRAWN": "Zurückgezogen"
+  },
+  "priority": {
+    "HIGH": "Hoch",
+    "MEDIUM": "Mittel",
+    "LOW": "Niedrig"
+  },
+  "actions": {
+    "view": "Anfrage ansehen"
+  },
+  "empty": {
+    "title": "Alles erledigt",
+    "description": "Ihnen sind derzeit keine Anfragen zugewiesen.",
+    "filteredTitle": "Keine passenden Anfragen",
+    "filteredDescription": "Versuchen Sie einen anderen Status, eine andere Priorität oder Suche."
+  },
+  "forbidden": {
+    "title": "Zugriff verweigert",
+    "description": "Sie haben keine Berechtigung, Genehmigungen in diesem Land zu prüfen.",
+    "otherCountry": "Sie haben keinen Zugriff, um diese Anfrage in diesem Land zu prüfen."
+  },
+  "detail": {
+    "metadata": {
+      "title": "Anfragedetails"
+    },
+    "breadcrumb": {
+      "label": "Brotkrumennavigation",
+      "details": "Anfragedetails"
+    },
+    "back": "Zurück zu {list}",
+    "requestId": "Anfrage-ID: {id}",
+    "action": {
+      "pending": "Wartet auf Ihre Aktion",
+      "assigned": "Ihnen zugewiesen am {date}",
+      "decided": "Von {name} am {date}"
+    },
+    "overview": {
+      "title": "Anfrageübersicht",
+      "summary": {
+        "ADMIN_ACCESS": "{name} hat Plattform-Administratorzugriff in {countries} beantragt.",
+        "CREATE_ORG": "{name} hat beantragt, die Organisation {subject} zu erstellen.",
+        "JOIN_ORG": "{name} hat beantragt, der Organisation {subject} beizutreten."
+      },
+      "requestedBy": "Beantragt von",
+      "email": "E-Mail-Adresse",
+      "subject": {
+        "ADMIN_ACCESS": "Aktuelle Organisation",
+        "CREATE_ORG": "Vorgeschlagene Organisation",
+        "JOIN_ORG": "Organisation"
+      },
+      "countries": "Länder",
+      "jobTitle": "Berufsbezeichnung",
+      "department": "Abteilung",
+      "employeeId": "Personalnummer",
+      "requestedOn": "Beantragt am",
+      "assignedTo": "Zugewiesen an",
+      "you": "Sie ({name})",
+      "reviewedBy": "Geprüft von"
+    },
+    "tabs": {
+      "label": "Anfrageabschnitte",
+      "details": "Details",
+      "access": "Beantragter Zugriff",
+      "documents": "Dokumente",
+      "noDocuments": "Dieser Anfrage wurden keine Dokumente beigefügt.",
+      "creatorAccessTitle": "Vollständiger Organisationszugriff",
+      "creatorAccess": "Der Ersteller wird Administrator der Organisation und erhält alle Berechtigungen darin.",
+      "ai": "KI-Prüfung"
+    },
+    "accessSummary": {
+      "title": "Übersicht des beantragten Zugriffs",
+      "description": {
+        "ADMIN_ACCESS": "Der Antragsteller beantragt diese Plattformberechtigungen.",
+        "CREATE_ORG": "Als Administrator der Organisation erhält der Ersteller diese Berechtigungen.",
+        "JOIN_ORG": "Das Mitglied beantragt Zugriff auf diese Bereiche der Organisation."
+      },
+      "more": "+{count, number} weitere",
+      "moreDescription": "Zusätzlicher Zugriff"
+    },
+    "progress": {
+      "title": "Anfragefortschritt",
+      "stages": {
+        "submitted": "Anfrage eingereicht",
+        "review": "In Prüfung",
+        "decision": "Genehmigung / Ablehnung",
+        "completed": "Abgeschlossen"
+      },
+      "states": {
+        "done": "Abgeschlossen",
+        "current": "Aktueller Schritt",
+        "pending": "Ausstehend",
+        "rejected": "Gestoppt"
+      },
+      "assigned": "Zugewiesen an {name} am {date}"
+    },
+    "additional": {
+      "title": "Zusätzliche Informationen",
+      "sla": "Antwortzeit",
+      "onTime": "Fristgerecht",
+      "industry": "Branche",
+      "size": "Organisationsgröße",
+      "website": "Website",
+      "members": "Mitglieder",
+      "country": "Land",
+      "joiningDate": "Beitrittsdatum",
+      "reviewComment": "Kommentar des Prüfers"
+    },
+    "decision": {
+      "note": {
+        "ADMIN_ACCESS": "Durch die Genehmigung werden die beantragten Administratorberechtigungen erteilt. Der Antragsteller sieht Ihre Entscheidung auf seiner Onboarding-Seite.",
+        "CREATE_ORG": "Durch die Genehmigung wird die Organisation mit dem Antragsteller als Administrator erstellt. Der Antragsteller sieht Ihre Entscheidung auf seiner Onboarding-Seite.",
+        "JOIN_ORG": "Durch die Genehmigung wird der Antragsteller mit dem beantragten Zugriff zur Organisation hinzugefügt. Der Antragsteller sieht Ihre Entscheidung auf seiner Onboarding-Seite."
+      },
+      "approve": "Anfrage genehmigen",
+      "reject": "Anfrage ablehnen",
+      "approveTitle": "Diese Anfrage genehmigen?",
+      "approveDescription": {
+        "ADMIN_ACCESS": "Der Antragsteller wird Administrator mit den beantragten Berechtigungen.",
+        "CREATE_ORG": "Die Organisation wird erstellt und der Antragsteller wird ihr Administrator.",
+        "JOIN_ORG": "Der Antragsteller tritt der Organisation mit dem beantragten Zugriff bei."
+      },
+      "rejectTitle": "Diese Anfrage ablehnen?",
+      "rejectDescription": "Der Antragsteller sieht Ihre Begründung auf seiner Onboarding-Seite.",
+      "comment": "Kommentar (optional)",
+      "commentPlaceholder": "Notiz für die Akten hinzufügen",
+      "reason": "Ablehnungsgrund",
+      "reasonPlaceholder": "Erläutern Sie, was fehlt oder warum die Anfrage nicht genehmigt werden kann",
+      "reasonRequired": "Geben Sie einen Grund für die Ablehnung an.",
+      "confirmApprove": "Genehmigen",
+      "confirmReject": "Ablehnen"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "KI-Prüfung",
+      "starting": "Wird gestartet…",
+      "running": "KI-Prüfung läuft…",
+      "completed": "KI-Prüfung abgeschlossen",
+      "retry": "KI-Prüfung erneut versuchen"
+    },
+    "toast": {
+      "completed": "KI-Prüfung abgeschlossen",
+      "failed": "KI-Prüfung konnte nicht abgeschlossen werden"
+    },
+    "empty": {
+      "title": "Noch keine KI-Prüfung",
+      "description": "Die prüfende Person kann eine KI-Prüfung starten, um Adresse, Dokumente und Angaben zu verifizieren."
+    },
+    "running": {
+      "title": "KI-Prüfung läuft",
+      "description": "Sie läuft im Hintergrund und dauert meist ein bis zwei Minuten. Sie können die Seite verlassen und später zurückkehren."
+    },
+    "failed": {
+      "title": "KI-Prüfung konnte nicht abgeschlossen werden",
+      "description": "Prüfen Sie den Antrag manuell oder versuchen Sie die KI-Prüfung erneut."
+    },
+    "counts": "{pass} bestanden · {warn} zu prüfen · {fail} fehlgeschlagen",
+    "completedAt": "abgeschlossen {date}",
+    "disclaimer": "Automatische Prüfungen zur Unterstützung Ihrer Entscheidung. Die Entscheidung treffen Sie.",
+    "recommendation": {
+      "APPROVE": "Kann genehmigt werden",
+      "MANUAL_REVIEW": "Genauer prüfen",
+      "REJECT": "Ablehnung empfohlen"
+    },
+    "verdict": {
+      "PASS": "Bestanden",
+      "WARN": "Prüfen",
+      "FAIL": "Fehlgeschlagen",
+      "NOT_APPLICABLE": "Entfällt"
+    },
+    "sections": {
+      "summary": "Zusammenfassung",
+      "concerns": "Bedenken",
+      "strengths": "Stärken",
+      "questions": "Bei der antragstellenden Person nachfragen",
+      "address": "Adresse",
+      "documents": "Dokumente",
+      "otherChecks": "Weitere Prüfungen"
+    },
+    "address": {
+      "none": "Keine Adresse angegeben",
+      "postalCodeExists": "Postleitzahl existiert",
+      "postalCodeMatchesCity": "Postleitzahl passt zur Stadt",
+      "postalCodeMatchesState": "Postleitzahl passt zum Bundesland",
+      "cityStateCountryConsistent": "Stadt, Bundesland und Land passen zusammen",
+      "streetAddressComplete": "Straßenadresse ist vollständig",
+      "matchesAddressProof": "Stimmt mit dem Adressnachweis überein"
+    },
+    "document": {
+      "uploadedAs": "Hochgeladen als {slot}",
+      "detectedAs": "Erkannt als: {type}",
+      "rightDocumentType": "Richtiges Dokument für dieses Feld",
+      "legible": "Lesbar",
+      "notExpired": "Gültig, nicht abgelaufen",
+      "noSignsOfTampering": "Keine Anzeichen von Manipulation",
+      "detailsMatchApplication": "Angaben stimmen mit dem Antrag überein",
+      "extracted": "Angaben im Dokument",
+      "field": "Feld",
+      "value": "Wert",
+      "match": "Stimmt mit dem Antrag überein"
+    },
+    "match": {
+      "YES": "Stimmt überein",
+      "NO": "Stimmt nicht überein",
+      "NOT_IN_FORM": "Nicht im Formular"
+    },
+    "category": {
+      "IDENTITY": "Identität",
+      "BUSINESS": "Unternehmen",
+      "EMPLOYMENT": "Beschäftigung",
+      "CONTACT": "Kontakt",
+      "CONSISTENCY": "Stimmigkeit",
+      "PERMISSIONS": "Berechtigungen"
+    }
+  }
+}

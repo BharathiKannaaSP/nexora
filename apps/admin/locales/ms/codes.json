@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "Permintaan akses pentadbir anda telah disimpan"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Permintaan organisasi anda telah dihantar"
+    },
+    "ORGANIZATION_FILE_INVALID": "Satu fail tidak dapat digunakan. Sila muat naik semula",
+    "ORGANIZATION_FILE_DUPLICATE": "Setiap fail hanya boleh digunakan sekali",
+    "NO_REVIEWER_AVAILABLE": "Belum ada penyemak tersedia untuk permintaan ini. Sila cuba lagi kemudian atau hubungi sokongan.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Permintaan anda untuk menyertai organisasi telah dihantar"
+    },
+    "APPROVAL_APPROVED": "Permintaan diluluskan",
+    "APPROVAL_REJECTED": "Permintaan ditolak"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "Jenis fail ini tidak dibenarkan",
     "FILE_TOO_LARGE": "Fail ini terlalu besar",
     "UPLOAD_NOT_FOUND": "Muat naik tidak ditemui atau telah tamat tempoh. Sila cuba lagi",
-    "UPLOAD_FAILED": "Fail tidak dapat dimuat naik. Sila cuba lagi"
+    "UPLOAD_FAILED": "Fail tidak dapat dimuat naik. Sila cuba lagi",
+    "UPLOAD": {
+      "DELETED": "Fail dipadam"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "Permintaan organisasi tidak ditemui",
     "REQUEST_INCOMPLETE": "Permintaan ini tiada butiran yang diperlukan",
     "NOT_FOUND": "Organisasi tidak ditemui"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "Organisasi tidak ditemui",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "Kelulusan dimuatkan."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "Bilangan kelulusan dimuatkan."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "Imej profil ini tidak boleh digunakan. Sila muat naik semula.",
+  "APPROVAL_NOT_FOUND": "Permintaan ini tidak wujud atau tidak ditugaskan kepada anda",
+  "APPROVAL_ALREADY_DECIDED": "Permintaan ini telah pun diputuskan",
+  "APPROVAL_FORBIDDEN": "Anda tidak lagi boleh menyemak permintaan ini",
+  "APPROVAL_COUNTRY_FORBIDDEN": "Anda tiada akses kepada permintaan ini di negara ini",
+  "APPROVAL_REQUEST_INCOMPLETE": "Permintaan ini kekurangan butiran yang diperlukan untuk meluluskannya",
+  "AI_REVIEW": {
+    "QUEUED": "Semakan AI dimulakan"
+  },
+  "AI_REVIEW_EXISTS": "Permohonan ini sudah mempunyai semakan AI",
+  "AI_REVIEW_FORBIDDEN": "Hanya penyemak permohonan boleh memulakan semakan AI",
+  "AI_REVIEW_UNAVAILABLE": "Semakan AI tidak dapat dimulakan sekarang. Cuba lagi nanti."
 }

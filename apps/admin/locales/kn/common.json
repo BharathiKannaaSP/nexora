@@ -1,5 +1,6 @@
 {
   "languageLabel": "ಭಾಷೆ",
+  "countryLabel": "ದೇಶ",
   "error": {
     "title": "ಏನೋ ತಪ್ಪಾಗಿದೆ",
     "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
@@ -22,7 +23,8 @@
   },
   "form": {
     "invalidField": "ದಯವಿಟ್ಟು ಈ ಕ್ಷೇತ್ರವನ್ನು ಪರಿಶೀಲಿಸಿ.",
-    "noResults": "ಯಾವುದೇ ಫಲಿತಾಂಶಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+    "noResults": "ಯಾವುದೇ ಫಲಿತಾಂಶಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+    "characterCount": "{count, number} / {max, number}"
   },
   "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
   "closeNotification": "ಅಧಿಸೂಚನೆಯನ್ನು ಮುಚ್ಚಿ",
@@ -35,5 +37,37 @@
     "clickToReplace": "ಬದಲಾಯಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
     "remove": "{name} ತೆಗೆದುಹಾಕಿ",
     "noFile": "ಯಾವುದೇ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ"
+  },
+  "uploadedFiles": {
+    "columns": {
+      "type": "ಪ್ರಕಾರ",
+      "file": "ಫೈಲ್",
+      "size": "ಗಾತ್ರ",
+      "actions": "ಕ್ರಿಯೆಗಳು"
+    },
+    "view": "ವೀಕ್ಷಿಸಿ",
+    "download": "ಡೌನ್‌ಲೋಡ್",
+    "viewFile": "{name} ವೀಕ್ಷಿಸಿ",
+    "downloadFile": "{name} ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "deleteTitle": "{name} ಅಳಿಸಬೇಕೆ?",
+    "deleteDescription": "ಫೈಲ್ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "organizationPicker": {
+    "searchPlaceholder": "ಹೆಸರಿನ ಮೂಲಕ ಸಂಸ್ಥೆಯನ್ನು ಹುಡುಕಿ",
+    "noResults": "“{search}” ಗೆ ಹೊಂದುವ ಯಾವುದೇ ಸಂಸ್ಥೆಗಳಿಲ್ಲ",
+    "empty": "ಸೇರಲು ಇನ್ನೂ ಯಾವುದೇ ಸಂಸ್ಥೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+    "members": "{count, plural, one {# ಸದಸ್ಯ} other {# ಸದಸ್ಯರು}}",
+    "scrollBack": "ಹಿಂದಿನ ಸಂಸ್ಥೆಗಳನ್ನು ತೋರಿಸಿ",
+    "scrollForward": "ಇನ್ನಷ್ಟು ಸಂಸ್ಥೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "table": {
+    "showing": "{total, number} ವಿನಂತಿಗಳಲ್ಲಿ {from, number} ರಿಂದ {to, number} ತೋರಿಸಲಾಗುತ್ತಿದೆ",
+    "perPage": "{count, number} / ಪುಟ",
+    "rowsPerPage": "ಪ್ರತಿ ಪುಟಕ್ಕೆ ಸಾಲುಗಳು",
+    "clearFilters": "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "pagination": "ಪುಟ ವಿಂಗಡಣೆ",
+    "previousPage": "ಹಿಂದಿನ ಪುಟ",
+    "nextPage": "ಮುಂದಿನ ಪುಟ",
+    "goToPage": "ಪುಟ {page, number}"
   }
 }

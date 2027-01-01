@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "Tu solicitud de acceso de administrador se ha guardado"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Tu solicitud de organización se ha enviado"
+    },
+    "ORGANIZATION_FILE_INVALID": "No se pudo usar un archivo. Vuelve a subirlo",
+    "ORGANIZATION_FILE_DUPLICATE": "Cada archivo solo se puede usar una vez",
+    "NO_REVIEWER_AVAILABLE": "Todavía no hay ningún revisor disponible para esta solicitud. Inténtalo más tarde o contacta con soporte.",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "Se ha enviado tu solicitud para unirte a la organización"
+    },
+    "APPROVAL_APPROVED": "Solicitud aprobada",
+    "APPROVAL_REJECTED": "Solicitud rechazada"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "Este tipo de archivo no está permitido",
     "FILE_TOO_LARGE": "Este archivo es demasiado grande",
     "UPLOAD_NOT_FOUND": "No se encontró la subida o ha caducado. Inténtalo de nuevo",
-    "UPLOAD_FAILED": "No se pudo subir el archivo. Inténtalo de nuevo"
+    "UPLOAD_FAILED": "No se pudo subir el archivo. Inténtalo de nuevo",
+    "UPLOAD": {
+      "DELETED": "Archivo eliminado"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "No se encontró la solicitud de organización",
     "REQUEST_INCOMPLETE": "A esta solicitud le faltan datos obligatorios",
     "NOT_FOUND": "No se encontró la organización"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "Organización no encontrada",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "Aprobaciones cargadas."
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "Recuentos de aprobaciones cargados."
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "No se puede usar esta imagen de perfil. Vuelve a subirla.",
+  "APPROVAL_NOT_FOUND": "Esta solicitud no existe o no está asignada a ti",
+  "APPROVAL_ALREADY_DECIDED": "Ya se tomó una decisión sobre esta solicitud",
+  "APPROVAL_FORBIDDEN": "Ya no puedes revisar esta solicitud",
+  "APPROVAL_COUNTRY_FORBIDDEN": "No tienes acceso a esta solicitud en este país",
+  "APPROVAL_REQUEST_INCOMPLETE": "A esta solicitud le faltan datos necesarios para aprobarla",
+  "AI_REVIEW": {
+    "QUEUED": "Revisión con IA iniciada"
+  },
+  "AI_REVIEW_EXISTS": "Esta solicitud ya tiene una revisión con IA",
+  "AI_REVIEW_FORBIDDEN": "Solo el revisor de la solicitud puede iniciar una revisión con IA",
+  "AI_REVIEW_UNAVAILABLE": "No se puede iniciar la revisión con IA ahora. Inténtalo más tarde."
 }

@@ -58,13 +58,27 @@
   "ONBOARDING": {
     "BECOME_ADMIN_REQUEST": {
       "SUCCESS": "管理者アクセスのリクエストを保存しました"
-    }
+    },
+    "CREATE_ORGANIZATION_REQUEST": {
+      "SUCCESS": "組織の申請を送信しました"
+    },
+    "ORGANIZATION_FILE_INVALID": "使用できないファイルがあります。もう一度アップロードしてください",
+    "ORGANIZATION_FILE_DUPLICATE": "同じファイルは一度しか使用できません",
+    "NO_REVIEWER_AVAILABLE": "このリクエストを担当できるレビュアーがまだいません。後でもう一度お試しいただくか、サポートにお問い合わせください。",
+    "JOIN_ORGANIZATION_REQUEST": {
+      "SUCCESS": "組織への参加リクエストを送信しました"
+    },
+    "APPROVAL_APPROVED": "申請を承認しました",
+    "APPROVAL_REJECTED": "申請を却下しました"
   },
   "MEDIA": {
     "UNSUPPORTED_TYPE": "このファイル形式は使用できません",
     "FILE_TOO_LARGE": "ファイルが大きすぎます",
     "UPLOAD_NOT_FOUND": "アップロードが見つからないか、期限が切れました。もう一度お試しください",
-    "UPLOAD_FAILED": "ファイルをアップロードできませんでした。もう一度お試しください"
+    "UPLOAD_FAILED": "ファイルをアップロードできませんでした。もう一度お試しください",
+    "UPLOAD": {
+      "DELETED": "ファイルを削除しました"
+    }
   },
   "ORGANIZATION": {
     "REQUEST_SUBMITTED": {
@@ -83,5 +97,26 @@
     "REQUEST_NOT_FOUND": "組織の申請が見つかりません",
     "REQUEST_INCOMPLETE": "この申請には必須の情報が不足しています",
     "NOT_FOUND": "組織が見つかりません"
-  }
+  },
+  "ORGANIZATION_NOT_FOUND": "組織が見つかりません",
+  "AGGREGATE": {
+    "APPROVALS": {
+      "SUCCESS": "承認を読み込みました。"
+    },
+    "APPROVALS_SUMMARY": {
+      "SUCCESS": "承認件数を読み込みました。"
+    }
+  },
+  "PROFILE_IMAGE_INVALID": "このプロフィール画像は使用できません。もう一度アップロードしてください。",
+  "APPROVAL_NOT_FOUND": "この申請は存在しないか、あなたに割り当てられていません",
+  "APPROVAL_ALREADY_DECIDED": "この申請はすでに処理済みです",
+  "APPROVAL_FORBIDDEN": "この申請はもう審査できません",
+  "APPROVAL_COUNTRY_FORBIDDEN": "この国ではこの申請にアクセスできません",
+  "APPROVAL_REQUEST_INCOMPLETE": "この申請には承認に必要な情報が不足しています",
+  "AI_REVIEW": {
+    "QUEUED": "AIレビューを開始しました"
+  },
+  "AI_REVIEW_EXISTS": "この申請にはすでにAIレビューがあります",
+  "AI_REVIEW_FORBIDDEN": "AIレビューを開始できるのは申請の担当レビュアーのみです",
+  "AI_REVIEW_UNAVAILABLE": "現在AIレビューを開始できません。後でもう一度お試しください。"
 }

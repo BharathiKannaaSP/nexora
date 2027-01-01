@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "title": "Aprobaciones",
+    "description": "Revisa las solicitudes que requieren tu aprobación y actúa sobre ellas."
+  },
+  "listLabel": "Solicitudes",
+  "you": "Tú",
+  "unknownUser": "Usuario desconocido",
+  "unknownSubject": "una organización",
+  "stats": {
+    "total": "Total: {status}",
+    "totalAll": "Total de solicitudes",
+    "requests": "Solicitudes",
+    "overdue": "Vencidas",
+    "needsAttention": "Requieren atención"
+  },
+  "tabs": {
+    "label": "Tipos de solicitud",
+    "all": "Todas"
+  },
+  "filters": {
+    "search": "Buscar solicitudes…",
+    "searchLabel": "Buscar solicitudes por nombre, correo electrónico u organización",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "all": "Todos"
+  },
+  "columns": {
+    "request": "Solicitud",
+    "type": "Tipo",
+    "submittedBy": "Enviada por",
+    "assignedTo": "Asignada a",
+    "priority": "Prioridad",
+    "submittedOn": "Enviada el",
+    "status": "Estado",
+    "actions": "Acciones"
+  },
+  "types": {
+    "ADMIN_ACCESS": {
+      "tab": "Solicitudes de administrador",
+      "badge": "Solicitud de administrador",
+      "title": "Solicitud de acceso de administrador",
+      "subtitle": "{name} solicitó acceso de administrador de la plataforma"
+    },
+    "CREATE_ORG": {
+      "tab": "Solicitudes de organización",
+      "badge": "Organización",
+      "title": "Creación de organización",
+      "subtitle": "{name} solicitó crear {subject}"
+    },
+    "JOIN_ORG": {
+      "tab": "Solicitudes de miembros",
+      "badge": "Solicitud de miembro",
+      "title": "Solicitud de unión de miembro",
+      "subtitle": "{name} solicitó unirse a {subject}"
+    }
+  },
+  "status": {
+    "ALL": "Todos los estados",
+    "PENDING": "Pendiente",
+    "UNDER_REVIEW": "En revisión",
+    "APPROVED": "Aprobada",
+    "REJECTED": "Rechazada",
+    "WITHDRAWN": "Retirada"
+  },
+  "priority": {
+    "HIGH": "Alta",
+    "MEDIUM": "Media",
+    "LOW": "Baja"
+  },
+  "actions": {
+    "view": "Ver solicitud"
+  },
+  "empty": {
+    "title": "Estás al día",
+    "description": "No tienes solicitudes asignadas en este momento.",
+    "filteredTitle": "No hay solicitudes coincidentes",
+    "filteredDescription": "Prueba con otro estado, prioridad o búsqueda."
+  },
+  "forbidden": {
+    "title": "Acceso denegado",
+    "description": "No tienes permiso para revisar aprobaciones en este país.",
+    "otherCountry": "No tienes acceso para revisar esta solicitud en este país."
+  },
+  "detail": {
+    "metadata": {
+      "title": "Detalles de la solicitud"
+    },
+    "breadcrumb": {
+      "label": "Ruta de navegación",
+      "details": "Detalles de la solicitud"
+    },
+    "back": "Volver a {list}",
+    "requestId": "ID de solicitud: {id}",
+    "action": {
+      "pending": "Pendiente de tu acción",
+      "assigned": "Asignada a ti el {date}",
+      "decided": "Por {name} el {date}"
+    },
+    "overview": {
+      "title": "Resumen de la solicitud",
+      "summary": {
+        "ADMIN_ACCESS": "{name} solicitó acceso de administrador de la plataforma en {countries}.",
+        "CREATE_ORG": "{name} solicitó crear la organización {subject}.",
+        "JOIN_ORG": "{name} solicitó unirse a la organización {subject}."
+      },
+      "requestedBy": "Solicitada por",
+      "email": "Correo electrónico",
+      "subject": {
+        "ADMIN_ACCESS": "Organización actual",
+        "CREATE_ORG": "Organización propuesta",
+        "JOIN_ORG": "Organización"
+      },
+      "countries": "Países",
+      "jobTitle": "Cargo",
+      "department": "Departamento",
+      "employeeId": "ID de empleado",
+      "requestedOn": "Solicitada el",
+      "assignedTo": "Asignada a",
+      "you": "Tú ({name})",
+      "reviewedBy": "Revisada por"
+    },
+    "tabs": {
+      "label": "Secciones de la solicitud",
+      "details": "Detalles",
+      "access": "Acceso solicitado",
+      "documents": "Documentos",
+      "noDocuments": "No se adjuntaron documentos a esta solicitud.",
+      "creatorAccessTitle": "Acceso completo a la organización",
+      "creatorAccess": "El creador se convierte en administrador de la organización, con todos sus permisos.",
+      "ai": "Revisión con IA"
+    },
+    "accessSummary": {
+      "title": "Resumen del acceso solicitado",
+      "description": {
+        "ADMIN_ACCESS": "El solicitante pide estos permisos de la plataforma.",
+        "CREATE_ORG": "Como administrador de la organización, el creador obtiene estos permisos.",
+        "JOIN_ORG": "El miembro solicita acceso a estas áreas de la organización."
+      },
+      "more": "+{count, number} más",
+      "moreDescription": "Acceso adicional"
+    },
+    "progress": {
+      "title": "Progreso de la solicitud",
+      "stages": {
+        "submitted": "Solicitud enviada",
+        "review": "En revisión",
+        "decision": "Aprobación / rechazo",
+        "completed": "Completada"
+      },
+      "states": {
+        "done": "Completado",
+        "current": "Paso actual",
+        "pending": "Pendiente",
+        "rejected": "Detenido"
+      },
+      "assigned": "Asignada a {name} el {date}"
+    },
+    "additional": {
+      "title": "Información adicional",
+      "sla": "Tiempo de respuesta",
+      "onTime": "A tiempo",
+      "industry": "Sector",
+      "size": "Tamaño de la organización",
+      "website": "Sitio web",
+      "members": "Miembros",
+      "country": "País",
+      "joiningDate": "Fecha de incorporación",
+      "reviewComment": "Comentario del revisor"
+    },
+    "decision": {
+      "note": {
+        "ADMIN_ACCESS": "Al aprobar, se conceden los permisos de administrador solicitados. El solicitante verá tu decisión en su página de incorporación.",
+        "CREATE_ORG": "Al aprobar, se crea la organización con el solicitante como administrador. El solicitante verá tu decisión en su página de incorporación.",
+        "JOIN_ORG": "Al aprobar, se añade al solicitante a la organización con el acceso solicitado. El solicitante verá tu decisión en su página de incorporación."
+      },
+      "approve": "Aprobar solicitud",
+      "reject": "Rechazar solicitud",
+      "approveTitle": "¿Aprobar esta solicitud?",
+      "approveDescription": {
+        "ADMIN_ACCESS": "El solicitante se convierte en administrador con los permisos que pidió.",
+        "CREATE_ORG": "Se crea la organización y el solicitante se convierte en su administrador.",
+        "JOIN_ORG": "El solicitante se une a la organización con el acceso que pidió."
+      },
+      "rejectTitle": "¿Rechazar esta solicitud?",
+      "rejectDescription": "El solicitante verá tu motivo en su página de incorporación.",
+      "comment": "Comentario (opcional)",
+      "commentPlaceholder": "Añade una nota para el registro",
+      "reason": "Motivo del rechazo",
+      "reasonPlaceholder": "Explica qué falta o por qué no se puede aprobar la solicitud",
+      "reasonRequired": "Indica un motivo para el rechazo.",
+      "confirmApprove": "Aprobar",
+      "confirmReject": "Rechazar"
+    }
+  },
+  "aiReview": {
+    "button": {
+      "start": "Revisión con IA",
+      "starting": "Iniciando…",
+      "running": "Revisión con IA en curso…",
+      "completed": "Revisión con IA completada",
+      "retry": "Reintentar revisión con IA"
+    },
+    "toast": {
+      "completed": "Revisión con IA completada",
+      "failed": "La revisión con IA no pudo terminar"
+    },
+    "empty": {
+      "title": "Aún no hay revisión con IA",
+      "description": "El revisor de la solicitud puede ejecutar una revisión con IA para verificar la dirección, los documentos y los datos."
+    },
+    "running": {
+      "title": "Revisión con IA en curso",
+      "description": "Se ejecuta en segundo plano y suele tardar uno o dos minutos. Puedes salir de esta página y volver."
+    },
+    "failed": {
+      "title": "La revisión con IA no pudo terminar",
+      "description": "Revisa esta solicitud manualmente o reintenta la revisión con IA."
+    },
+    "counts": "{pass} superadas · {warn} por revisar · {fail} fallidas",
+    "completedAt": "completada {date}",
+    "disclaimer": "Comprobaciones automáticas para apoyar tu decisión. La decisión final es tuya.",
+    "recommendation": {
+      "APPROVE": "Parece lista para aprobar",
+      "MANUAL_REVIEW": "Necesita una revisión más detallada",
+      "REJECT": "Se recomienda rechazar"
+    },
+    "verdict": {
+      "PASS": "Superada",
+      "WARN": "Revisar",
+      "FAIL": "Fallida",
+      "NOT_APPLICABLE": "N/A"
+    },
+    "sections": {
+      "summary": "Resumen",
+      "concerns": "Problemas",
+      "strengths": "Puntos fuertes",
+      "questions": "Preguntar al solicitante",
+      "address": "Dirección",
+      "documents": "Documentos",
+      "otherChecks": "Otras comprobaciones"
+    },
+    "address": {
+      "none": "No se indicó dirección",
+      "postalCodeExists": "El código postal existe",
+      "postalCodeMatchesCity": "El código postal corresponde a la ciudad",
+      "postalCodeMatchesState": "El código postal corresponde al estado",
+      "cityStateCountryConsistent": "Ciudad, estado y país coinciden",
+      "streetAddressComplete": "La dirección está completa",
+      "matchesAddressProof": "Coincide con el comprobante de domicilio"
+    },
+    "document": {
+      "uploadedAs": "Subido como {slot}",
+      "detectedAs": "Parece: {type}",
+      "rightDocumentType": "Documento correcto para este apartado",
+      "legible": "Legible",
+      "notExpired": "Vigente, no caducado",
+      "noSignsOfTampering": "Sin indicios de manipulación",
+      "detailsMatchApplication": "Los datos coinciden con la solicitud",
+      "extracted": "Datos encontrados en el documento",
+      "field": "Campo",
+      "value": "Valor",
+      "match": "Coincide con la solicitud"
+    },
+    "match": {
+      "YES": "Coincide",
+      "NO": "No coincide",
+      "NOT_IN_FORM": "No está en el formulario"
+    },
+    "category": {
+      "IDENTITY": "Identidad",
+      "BUSINESS": "Empresa",
+      "EMPLOYMENT": "Empleo",
+      "CONTACT": "Contacto",
+      "CONSISTENCY": "Coherencia",
+      "PERMISSIONS": "Permisos"
+    }
+  }
+}
